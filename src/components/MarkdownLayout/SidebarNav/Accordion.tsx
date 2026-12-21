@@ -3,9 +3,20 @@ import * as React from 'react';
 import { useEffect } from 'react';
 import useStickyState from '../../../hooks/useStickyState';
 
-export default function Accordion({ label, isActive, children }) {
+export default function Accordion({
+  label,
+  isActive,
+  children,
+  defaultExpanded = true,
+}: {
+  label: string;
+  isActive: boolean;
+  children: React.ReactNode;
+  /** Whether it starts open the first time (afterwards it remembers). */
+  defaultExpanded?: boolean;
+}) {
   const [expanded, setExpanded] = useStickyState(
-    true,
+    defaultExpanded,
     'guide:sidebarnav:isexpanded:' + label
   );
   useEffect(() => {

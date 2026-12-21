@@ -8,10 +8,7 @@
       "source": "Custom",
       "difficulty": "Normal",
       "isStarred": false,
-      "tags": [
-        "Proof",
-        "Strategy"
-      ],
+      "tags": [],
       "statement": "This is a custom write-up outline exercise focusing on geometry problem strategies and solution organization.",
       "solutionMetadata": {
         "kind": "none"
@@ -25,8 +22,11 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Games / greedy algorithms",
-        "Invariants / monovariants"
+        "Processes",
+        "Games",
+        "Algorithms",
+        "Global techniques",
+        "Invariants/monovariants"
       ],
       "statement": "Problem:\n\nFifty counters are on a table. Two players alternate taking away 1, 2, 3, 4, or 5 of them. Whoever picks up the last counter is the loser. Who has a winning strategy, the first player or the second?",
       "interaction": {
@@ -48,9 +48,14 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Games / greedy algorithms",
-        "Coloring schemes, extremal arguments",
-        "Combinatorial optimization"
+        "Processes",
+        "Games",
+        "Algorithms",
+        "Global techniques",
+        "Colourings",
+        "Local techniques",
+        "Extremal principle",
+        "Bounding"
       ],
       "statement": "Problem:\n\nSeveral weights are given, each of which is not heavier than $1 \\mathrm{lb}$. It is known that they cannot be divided into two groups such that the weight of each group is greater than $1 \\mathrm{lb}$. Find the maximum possible total weight of these weights.",
       "interaction": {
@@ -72,8 +77,10 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Games / greedy algorithms",
-        "Euler characteristic: V-E+F"
+        "Processes",
+        "Games",
+        "Algorithms",
+        "Graph Theory"
       ],
       "statement": "Problem:\n\nTen different points are marked on a circle. Two players $A$ and $B$ play the following game. $A$ moves first and the players alternate their moves. In each of the moves a player connects two of the points with a straight line segment. A player whose segment crosses a segment previously drawn will lose the game. Which player has a winning strategy and what is the strategy.",
       "interaction": {
@@ -95,8 +102,10 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Games / greedy algorithms",
-        "Rotation"
+        "Processes",
+        "Games",
+        "Algorithms",
+        "Transformations"
       ],
       "statement": "Problem:\n\nTwo players play a game with pennies, which are circles of radius $1$, on an $m \\times n$ rectangular table. Each player takes turns putting a penny on the table so that it touches no other penny. The first player who is unable to do so loses. The table starts with no pennies on it. Assuming that there is an infinite supply of pennies, for what values of $m$ and $n$ does the first player have a winning strategy?",
       "interaction": {
@@ -118,9 +127,14 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Invariants / monovariants",
-        "Coloring schemes, extremal arguments",
-        "Games / greedy algorithms"
+        "Global techniques",
+        "Invariants/monovariants",
+        "Colourings",
+        "Local techniques",
+        "Extremal principle",
+        "Processes",
+        "Games",
+        "Algorithms"
       ],
       "statement": "Problem:\n\nTwo players, Cat and Mouse, play the following game on a $4 \\times 4$ checkerboard. Each player places a checker on a cell of the board (Cat goes first). Then, the two players take turns moving their checkers to an adjacent square, either vertically or horizontally (Cat again goes first). If, after either player's move, the two checkers occupy the same square, Cat wins. Otherwise, if each checker has made 2013 moves without this happening, Mouse wins. Determine, with proof, which player has a winning strategy.",
       "interaction": {
@@ -142,8 +156,11 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Games / greedy algorithms",
-        "Invariants / monovariants"
+        "Processes",
+        "Games",
+        "Algorithms",
+        "Global techniques",
+        "Invariants/monovariants"
       ],
       "statement": "Problem:\n\nIn a certain two-player game, you start with a rectangular $m \\times n$ grid of squares. On each turn, a player either makes a horizontal cut and takes away the portion of the rectangle above the cut, or makes a vertical cut and takes away the portion to the right. Whichever player takes the last square (in the bottom left corner) loses. If both players play perfectly, determine for which values of $m$ and $n$ the first player will win.",
       "interaction": {
@@ -165,8 +182,11 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Invariants / monovariants",
-        "Games / greedy algorithms"
+        "Global techniques",
+        "Invariants/monovariants",
+        "Processes",
+        "Games",
+        "Algorithms"
       ],
       "statement": "Problem:\n\nAlice and Bob play the following game on the whiteboard. First, Alice writes an odd number in binary on the board. Then, beginning with Bob, the players take turns modifying the number in one of two ways: subtracting $1$ from it (preserving the binary notation), or erasing its last digit. When the whiteboard is blank, the last player to have played wins. Which player has a winning strategy?",
       "interaction": {
@@ -188,9 +208,14 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Coloring schemes, extremal arguments",
-        "Invariants / monovariants",
-        "Games / greedy algorithms"
+        "Global techniques",
+        "Colourings",
+        "Local techniques",
+        "Extremal principle",
+        "Invariants/monovariants",
+        "Processes",
+        "Games",
+        "Algorithms"
       ],
       "statement": "Problem:\n\nLet $n>3$ be an integer which is not divisible by $3$. Two players $A$ and $B$ play the following game with an $n \\times n$ chocolate table. First, player $A$ has to choose and remove one piece of the chocolate, without breaking other pieces. After his move, player $B$ tries to partition the remaining chocolate into $3 \\times 1$ (and $1 \\times 3$) rectangles. If $B$ manages to do so, then he/she is the winner. Otherwise the winner is $A$. Determine which player has a winning strategy and describe the strategy.",
       "interaction": {
@@ -212,8 +237,11 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Games / greedy algorithms",
-        "Invariants / monovariants"
+        "Processes",
+        "Games",
+        "Algorithms",
+        "Global techniques",
+        "Invariants/monovariants"
       ],
       "statement": "Problem:\n\nThe sequence of numbers $1, 2, 3, \\ldots, 100$ is written on the blackboard. Between each two consecutive numbers a square box is drawn. Player $A$ starts the game and the players $A$ and $B$ alternate the moves. In each turn a player chooses an empty box and places \"+\" or \".\" sign in it. After all the boxes are filled the expression on the blackboard is evaluated and if the result is an odd number the winner is $A$. Otherwise the winner is $B$. Determine which of the players has a winning strategy and what the strategy is.",
       "interaction": {
@@ -235,8 +263,11 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Invariants / monovariants",
-        "Games / greedy algorithms"
+        "Global techniques",
+        "Invariants/monovariants",
+        "Processes",
+        "Games",
+        "Algorithms"
       ],
       "statement": "Problem:\n\nArt and Ben play a game while sharing an $m \\times n$ chocolate bar. They take turns breaking the bar into two rectangular pieces along one of the lines and eating the smaller piece. (If the two pieces are equal, they can choose which piece to eat.) Whoever is left with the last $1 \\times 1$ square of chocolate loses. If Art moves first, describe all pairs $(m, n)$ for which Ben has a winning strategy.",
       "interaction": {
@@ -258,7 +289,9 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Games / greedy algorithms"
+        "Processes",
+        "Games",
+        "Algorithms"
       ],
       "statement": "Problem:\n\nGiven a square table $n \\times n$, two players $A$ and $B$ are playing the following game: At the beginning all cells of the table are empty, and the players alternate playing with coins. Player $A$ has the first move, and in each of the moves a player will put a coin on some of the cells that doesn't contain a coin and is not adjacent to any of the cells that already contains a coin. The player who makes the last move is the winner. Which player has a winning strategy and what is the strategy?\n\nRemark. The cells are adjacent if they share an edge.",
       "interaction": {
@@ -280,8 +313,11 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Games / greedy algorithms",
-        "Invariants / monovariants"
+        "Processes",
+        "Games",
+        "Algorithms",
+        "Global techniques",
+        "Invariants/monovariants"
       ],
       "statement": "Problem:\n\nAlex and Bob have $30$ matches. Alex picks up somewhere between one and six matches (inclusive), then Bob picks up somewhere between one and six matches, and so on. The player who picks up the last match wins. How many matches should Alex pick up at the beginning to guarantee that he will be able to win?",
       "interaction": {
@@ -303,8 +339,11 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Games / greedy algorithms",
-        "Invariants / monovariants"
+        "Processes",
+        "Games",
+        "Algorithms",
+        "Global techniques",
+        "Invariants/monovariants"
       ],
       "statement": "Problem:\n\nAerith and Bob take turns picking a nonnegative integer, each time changing exactly one digit from the other's last number. The first person to pick a number that (s)he picked before loses. If Aerith goes first, and both play optimally, who wins?\n\n(Note: There are no leading zeroes, except in the number $0$ itself. For instance, if one person picks $2020$, the other could respond by picking $0020=20$, however the reverse does not hold.)",
       "interaction": {
@@ -326,10 +365,13 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Pigeonhole principle",
+        "Local techniques",
+        "Pigeonhole Principle",
+        "Processes",
         "Algorithms",
-        "Games / greedy algorithms",
-        "Sums and products"
+        "Games",
+        "Sequences",
+        "Summation Methods"
       ],
       "statement": "Problem:\n\nThe Moria Indestructible Phone Co. has hired you to test the hardiness of their newest smartphone model, the Mithril II. Your assignment is to determine the lowest floor of the Burj Khalifa tower (the world's tallest building, with 163 floors) from which the phone must be dropped to break it. You can ride the elevator to any floor, drop the phone to the ground, and then test whether it is intact. You may assume that if the phone breaks at a given floor, it consistently breaks at that floor and all higher floors. But the company has given you only two Mithril II's to test, and once one of them breaks, it remains broken.\nWhat is the minimum number of drops needed to determine the minimum floor of breaking, or else to conclude that the phone will withstand dropping from any of the floors?",
       "interaction": {
@@ -351,9 +393,11 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Games / greedy algorithms",
-        "Invariants / monovariants",
-        "Algorithms"
+        "Processes",
+        "Games",
+        "Algorithms",
+        "Global techniques",
+        "Invariants/monovariants"
       ],
       "statement": "Problem:\n\nSuppose $2011$ light bulbs are arranged in a row. Each bulb has a button under it. Pressing the button will change the state of the bulb above it (on to off or vice versa) and will also change the two neighboring bulbs, or the single neighboring bulb in the case of one of the two end buttons. Is it always possible, regardless of the initial state of the bulbs, to turn them all off by pressing some buttons?",
       "interaction": {
@@ -375,9 +419,11 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Games / greedy algorithms",
-        "Invariants / monovariants",
-        "Algorithms"
+        "Processes",
+        "Games",
+        "Algorithms",
+        "Global techniques",
+        "Invariants/monovariants"
       ],
       "statement": "Problem:\n\nIt's a week before Thanksgiving, and a family is trying to find their turkey. There are 5 boxes in a row, and the turkey is hiding in one of the 5 boxes.\n\nEvery day, the family is allowed to check one box to try to find the turkey, and every night, the turkey moves to a box right next to the box it was in. For example, from box 3 it could move to box 2 or 4, and from box 5 it must move to box 4. Determine a strategy for the family to catch the turkey before Thanksgiving.",
       "interaction": {
@@ -399,10 +445,16 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Greatest common divisors (gcd)",
-        "Pigeonhole principle",
-        "Induction / smoothing",
-        "Games / greedy algorithms"
+        "Divisibility",
+        "GCD/LCM",
+        "Local techniques",
+        "Pigeonhole Principle",
+        "Induction",
+        "Inequality",
+        "Smoothing",
+        "Processes",
+        "Games",
+        "Algorithms"
       ],
       "statement": "Problem:\nLet $a_{1}, a_{2}, a_{3}, \\ldots$ be a sequence of positive integers with the following property: if $S$ is any nonempty set of positive integers, there exists $s \\in S$ with $a_{s} \\leq \\operatorname{gcd}(S)$. Prove that $n!$ is divisible by $a_{1} a_{2} \\cdots a_{n}$ for every positive integer $n$.",
       "interaction": {

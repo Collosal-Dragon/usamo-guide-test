@@ -8,7 +8,11 @@
       "source": "Custom",
       "difficulty": "Easy",
       "isStarred": false,
-      "tags": ["Diophantine Equations", "Factorization techniques"],
+      "tags": [
+        "Diophantines",
+        "Polynomials",
+        "Factorisation"
+      ],
       "statement": "Find all integer pairs $(x,y)$ satisfying\n$$\nx^2-y^2=77.\n$$\nRemember to include negative values of either variable.",
       "author": "Neal Shandilya",
       "interaction": {
@@ -29,7 +33,10 @@
       "source": "Custom",
       "difficulty": "Easy",
       "isStarred": false,
-      "tags": ["Diophantine Equations", "Modular Arithmetic"],
+      "tags": [
+        "Diophantines",
+        "Modular arithmetic"
+      ],
       "statement": "Prove that there are no integers $x,y,z$ satisfying\n$$\nx^2+y^2=4z^2+3.\n$$",
       "author": "Neal Shandilya",
       "interaction": {
@@ -51,9 +58,10 @@
       "difficulty": "Easy",
       "isStarred": true,
       "tags": [
-        "Diophantine Equations",
-        "Greatest common divisors (gcd)",
-        "Unique factorization"
+        "Diophantines",
+        "Divisibility",
+        "GCD/LCM",
+        "Primes"
       ],
       "statement": "Find all positive integer triples $(x,y,z)$ such that\n$$\n\\gcd(x,y)=1,\\qquad x+y=25,\\qquad xy=z^2.\n$$",
       "author": "Neal Shandilya",
@@ -75,7 +83,10 @@
       "source": "Custom",
       "difficulty": "Normal",
       "isStarred": false,
-      "tags": ["Diophantine Equations", "Unique factorization"],
+      "tags": [
+        "Diophantines",
+        "Primes"
+      ],
       "statement": "Find all integer pairs $(x,y)$ satisfying\n$$\nx^2=10y^4.\n$$\nUse the exponent of a prime in the factorization, rather than estimates of square roots.",
       "author": "Neal Shandilya",
       "interaction": {
@@ -96,7 +107,9 @@
       "source": "Custom",
       "difficulty": "Normal",
       "isStarred": false,
-      "tags": ["Diophantine Equations", "Perfect Squares"],
+      "tags": [
+        "Diophantines"
+      ],
       "statement": "Find all pairs of nonnegative integers $(n,m)$ satisfying\n$$\nm^2=n^2+3n+1.\n$$",
       "author": "Neal Shandilya",
       "interaction": {
@@ -118,9 +131,10 @@
       "difficulty": "Normal",
       "isStarred": true,
       "tags": [
-        "Diophantine Equations",
-        "Factorization techniques",
-        "Unique factorization"
+        "Diophantines",
+        "Polynomials",
+        "Factorisation",
+        "Primes"
       ],
       "statement": "Find all pairs $(x,n)$ with $x$ an integer and $n$ a nonnegative integer such that\n$$\nx^2=2^n+9.\n$$",
       "author": "Neal Shandilya",
@@ -143,9 +157,9 @@
       "difficulty": "Normal",
       "isStarred": true,
       "tags": [
-        "Diophantine Equations",
-        "Pythagorean triples",
-        "Greatest common divisors (gcd)"
+        "Diophantines",
+        "Divisibility",
+        "GCD/LCM"
       ],
       "statement": "A Pythagorean triple is a triple of positive integers $(a,b,c)$ with $a^2+b^2=c^2$. It is primitive if $\\gcd(a,b,c)=1$.\n\nFind all ordered primitive Pythagorean triples with $c=65$. Derive the parameterization you use from a factorization; do not assume the Pythagorean triple formula.",
       "author": "Neal Shandilya",
@@ -168,9 +182,8 @@
       "difficulty": "Normal",
       "isStarred": false,
       "tags": [
-        "Diophantine Equations",
-        "Pythagorean triples",
-        "Modular Arithmetic"
+        "Diophantines",
+        "Modular arithmetic"
       ],
       "statement": "Let $(a,b,c)$ be a primitive Pythagorean triple of positive integers, so $a^2+b^2=c^2$ and $\\gcd(a,b,c)=1$. Prove that $60$ divides $abc$.",
       "author": "Neal Shandilya",
@@ -193,9 +206,10 @@
       "difficulty": "Hard",
       "isStarred": true,
       "tags": [
-        "Diophantine Equations",
-        "Modular Arithmetic",
-        "Infinite descent / root flipping"
+        "Diophantines",
+        "Modular arithmetic",
+        "Descent",
+        "Vieta Jumping"
       ],
       "statement": "Find all integer triples $(x,y,z)$ satisfying\n$$\nx^2+y^2=7z^2.\n$$\nA congruence alone will show that certain coordinates are divisible by $7$. Explain why repeating that observation rules out every nonzero solution.",
       "author": "Neal Shandilya",
@@ -218,10 +232,12 @@
       "difficulty": "Hard",
       "isStarred": true,
       "tags": [
-        "Diophantine Equations",
-        "Pell's equations",
-        "Infinite descent / root flipping",
-        "Recurrence relations"
+        "Diophantines",
+        "Pell’s equation",
+        "Descent",
+        "Vieta Jumping",
+        "Sequences",
+        "Recurrence Relations"
       ],
       "statement": "Determine all pairs of nonnegative integers $(x,y)$ satisfying\n$$\nx^2-3y^2=1.\n$$\nExpress the answer by a recurrence and prove that the recurrence produces every solution, rather than merely infinitely many solutions.",
       "author": "Neal Shandilya",
@@ -244,10 +260,13 @@
       "difficulty": "Very Hard",
       "isStarred": true,
       "tags": [
-        "Diophantine Equations",
-        "Vieta's formulas",
-        "Infinite descent / root flipping",
-        "Recurrence relations"
+        "Diophantines",
+        "Polynomials",
+        "Roots",
+        "Descent",
+        "Vieta Jumping",
+        "Sequences",
+        "Recurrence Relations"
       ],
       "statement": "Determine all ordered pairs of positive integers $(x,y)$ satisfying\n$$\nx^2+y^2+5=5xy.\n$$\nGive a rule that generates all the pairs, and prove both that the generated pairs satisfy the equation and that no other pairs exist.",
       "author": "Neal Shandilya",

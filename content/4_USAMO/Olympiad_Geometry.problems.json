@@ -9,7 +9,7 @@
       "difficulty": "Insane",
       "isStarred": true,
       "tags": [
-        "Geometry",
+        "Transformations",
         "Inversion"
       ],
       "statement": "This is a 2017 USAMO problem focusing on geometry and inversion transformations. See the full problem statement on [AoPS](https://artofproblemsolving.com/wiki/index.php/2017_USAMO_Problems/Problem_5).",
@@ -24,9 +24,7 @@
       "source": "USAMO",
       "difficulty": "Very Hard",
       "isStarred": false,
-      "tags": [
-        "Geometry"
-      ],
+      "tags": [],
       "statement": "This is a 2014 USAMO problem focusing on geometry. See the full problem statement on [AoPS](https://artofproblemsolving.com/wiki/index.php/2014_USAMO_Problems/Problem_1).",
       "solutionMetadata": {
         "kind": "none"
@@ -40,9 +38,10 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Miquel point",
-        "Cyclic quadrilaterals",
-        "Angle chasing"
+        "Circles",
+        "Concurrent circles",
+        "Quadrilaterals",
+        "Angle Chasing"
       ],
       "statement": "Problem:\nLet $A_{1}, B_{1}, C_{1}$ be the points on the sides $BC, CA, AB$ (respectively) of the triangle $ABC$. Prove that the three circles circumscribed about the triangles $\\triangle AB_{1}C_{1}$, $\\triangle BC_{1}A_{1}$, and $\\triangle CA_{1}B_{1}$ intersect at one point.",
       "interaction": {
@@ -64,10 +63,11 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Miquel point",
-        "Cyclic quadrilaterals",
-        "Rotation",
-        "Angle chasing"
+        "Circles",
+        "Concurrent circles",
+        "Quadrilaterals",
+        "Transformations",
+        "Angle Chasing"
       ],
       "statement": "Problem:\n\nAcute triangle $A B C$ is made of solid metal, and it is on top of a wooden table. Points $P$ on $A B$ and $Q$ on $A C$ are such that the perpendicular to $A B$ through $P$ intersects the perpendicular to $A C$ through $Q$ inside the triangle. Nails are hammered into the table at $P$ and $Q$. (The nails do not go through the triangle but are at its edges, bounding the triangle.) Prove that there is a unique position $R$ on $B C$ such that, if a nail is hammered into the table at $R$, the triangle will no longer be able to move (within the plane of the table).",
       "interaction": {
@@ -89,12 +89,14 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Triangle centers: centroid, incenter, circumcenter, orthocenter, Euler line, nine-point circle",
+        "Triangle",
+        "Centers",
+        "Angle Chasing",
         "Spiral similarity",
-        "Miquel point",
+        "Circles",
+        "Concurrent circles",
         "Tangents",
-        "Cyclic quadrilaterals",
-        "Angle chasing"
+        "Quadrilaterals"
       ],
       "statement": "In acute triangle $ABC$, segments $AD$, $BE$, and $CF$ are its altitudes, and $H$ is its orthocenter. Circle $\\omega$, centered at $O$, passes through $A$ and $H$ and intersects sides $AB$ and $AC$ again at $Q$ and $P$ (other than $A$), respectively. The circumcircle of triangle $OPQ$ is tangent to segment $BC$ at $R$. Prove that $CR/BR = ED/FD$.",
       "interaction": {
@@ -116,11 +118,13 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
+        "Angle Chasing",
         "Spiral similarity",
-        "Complex numbers in geometry",
-        "Angle chasing",
-        "Cyclic quadrilaterals",
-        "Miquel point"
+        "Computational",
+        "Complex numbers",
+        "Quadrilaterals",
+        "Circles",
+        "Concurrent circles"
       ],
       "statement": "Let $ABCD$ be a quadrilateral, and let $E$ and $F$ be points on sides $AD$ and $BC$, respectively, such that $AE/ED = BF/FC$. Ray $FE$ meets rays $BA$ and $CD$ at $S$ and $T$, respectively. Prove that the circumcircles of triangles $SAE$, $SBF$, $TCF$, and $TDE$ pass through a common point.",
       "interaction": {
@@ -142,14 +146,16 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
+        "Angle Chasing",
         "Tangents",
-        "Cyclic quadrilaterals",
-        "Brocard point, symmedians",
-        "Miquel point",
-        "Circle of Apollonius",
-        "Triangle trigonometry",
-        "Angle chasing",
-        "Triangle centers: centroid, incenter, circumcenter, orthocenter, Euler line, nine-point circle"
+        "Quadrilaterals",
+        "Triangle",
+        "Isogonal lines/points",
+        "Circles",
+        "Concurrent circles",
+        "Length chasing",
+        "Trigonometry",
+        "Centers"
       ],
       "statement": "Triangle $ABC$ is inscribed in circle $\\omega$. The tangent lines to $\\omega$ at $B$ and $C$ meet at $T$. Point $S$ lies on ray $BC$ such that $AS \\perp AT$. Points $B_1$ and $C_1$ lie on ray $ST$ (with $C_1$ in between $B_1$ and $S$) such that $B_1T = BT = C_1T$. Prove that triangles $ABC$ and $AB_1C_1$ are similar to each other.",
       "interaction": {
@@ -171,10 +177,15 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Miquel point",
-        "Isogonal/isotomic conjugates, barycentric coordinates",
-        "Concurrency and Collinearity",
-        "Angle chasing"
+        "Circles",
+        "Concurrent circles",
+        "Triangle",
+        "Isogonal lines/points",
+        "Computational",
+        "Barycentric coordinates",
+        "Others",
+        "Concurrent lines",
+        "Angle Chasing"
       ],
       "statement": "Let $P$, $Q$, and $R$ be the points on sides $BC$, $CA$, and $AB$ of an acute triangle $ABC$ such that triangle $PQR$ is equilateral and has minimal area among all such equilateral triangles. Prove that the perpendiculars from $A$ to line $QR$, from $B$ to line $RP$, and from $C$ to line $PQ$ are concurrent.",
       "interaction": {
@@ -196,9 +207,10 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Miquel point",
-        "Cyclic quadrilaterals",
-        "Angle chasing"
+        "Circles",
+        "Concurrent circles",
+        "Quadrilaterals",
+        "Angle Chasing"
       ],
       "statement": "In triangle $ABC$, points $P, Q, R$ lie on sides $BC, CA, AB$, respectively. Let $\\omega_A, \\omega_B, \\omega_C$ denote the circumcircles of triangles $AQR, BRP, CPQ$, respectively. Given the fact that segment $AP$ intersects $\\omega_A, \\omega_B, \\omega_C$ again at $X, Y, Z$ respectively, prove that $YX/XZ = BP/PC$.\n\n(This problem was suggested by Zuming Feng.)\n\n![](attached_image_1.png)",
       "interaction": {
@@ -220,13 +232,14 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Triangle centers: centroid, incenter, circumcenter, orthocenter, Euler line, nine-point circle",
-        "Circle of Apollonius",
-        "Cyclic quadrilaterals",
+        "Triangle",
+        "Centers",
+        "Circles",
+        "Quadrilaterals",
+        "Angle Chasing",
         "Spiral similarity",
-        "Miquel point",
-        "Polar triangles, harmonic conjugates",
-        "Angle chasing"
+        "Concurrent circles",
+        "Projective tools"
       ],
       "statement": "Problem:\n\nLet $ABC$ be a triangle with incenter $I$ whose incircle is tangent to $\\overline{BC}$, $\\overline{CA}$, $\\overline{AB}$ at $D, E, F$. Point $P$ lies on $\\overline{EF}$ such that $\\overline{DP} \\perp \\overline{EF}$. Ray $BP$ meets $\\overline{AC}$ at $Y$ and ray $CP$ meets $\\overline{AB}$ at $Z$. Point $Q$ is selected on the circumcircle of $\\triangle AYZ$ so that $\\overline{AQ} \\perp \\overline{BC}$.\nProve that $P, I, Q$ are collinear.\n\n![](attached_image_1.png)",
       "interaction": {
@@ -248,13 +261,17 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
+        "Angle Chasing",
         "Tangents",
+        "Transformations",
         "Inversion",
         "Homothety",
-        "Miquel point",
-        "Brocard point, symmedians",
-        "Isogonal/isotomic conjugates, barycentric coordinates",
-        "Angle chasing"
+        "Circles",
+        "Concurrent circles",
+        "Triangle",
+        "Isogonal lines/points",
+        "Computational",
+        "Barycentric coordinates"
       ],
       "statement": "Let $ABC$ be a triangle and let $M$ and $N$ denote the midpoints of $\\overline{AB}$ and $\\overline{AC}$, respectively. Let $X$ be a point such that $\\overline{AX}$ is tangent to the circumcircle of triangle $ABC$. Denote by $\\omega_B$ the circle through $M$ and $B$ tangent to $\\overline{MX}$, and by $\\omega_C$ the circle through $N$ and $C$ tangent to $\\overline{NX}$. Show that $\\omega_B$ and $\\omega_C$ intersect on line $BC$.",
       "interaction": {
@@ -276,13 +293,15 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
+        "Angle Chasing",
         "Spiral similarity",
-        "Radical axis theorem",
-        "Miquel point",
-        "Pappus theorem",
-        "Angle chasing",
+        "Circles",
+        "Radical axis",
+        "Concurrent circles",
+        "Projective tools",
+        "Transformations",
         "Inversion",
-        "Cyclic quadrilaterals",
+        "Quadrilaterals",
         "Tangents"
       ],
       "statement": "Let $ABC$ be a triangle with incenter $I$, and let $D$ be a point on line $BC$ satisfying $\\angle AID = 90^\\circ$. Let the excircle of triangle $ABC$ opposite the vertex $A$ be tangent to $\\overline{BC}$ at point $A_1$. Define points $B_1$ on $\\overline{CA}$ and $C_1$ on $\\overline{AB}$ analogously, using the excircles opposite $B$ and $C$, respectively.\nProve that if quadrilateral $AB_1A_1C_1$ is cyclic, then $\\overline{AD}$ is tangent to the circumcircle of $\\triangle DB_1C_1$.",
@@ -305,17 +324,23 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
+        "Angle Chasing",
         "Tangents",
-        "Radical axis theorem",
-        "Miquel point",
-        "Simson line",
+        "Circles",
+        "Radical axis",
+        "Concurrent circles",
+        "Triangle",
+        "Configurations",
         "Spiral similarity",
+        "Transformations",
         "Inversion",
         "Homothety",
-        "Complex numbers in geometry",
+        "Computational",
+        "Complex numbers",
+        "Length chasing",
         "Trigonometry",
-        "Isogonal/isotomic conjugates, barycentric coordinates",
-        "Angle chasing"
+        "Isogonal lines/points",
+        "Barycentric coordinates"
       ],
       "statement": "Let $\\triangle ABC$ be an acute triangle with orthocenter $H$ and circumcircle $\\Gamma$. A line through $H$ intersects segments $AB$ and $AC$ at $E$ and $F$, respectively. Let $K$ be the circumcenter of $\\triangle AEF$, and suppose line $AK$ intersects $\\Gamma$ again at a point $D$. Prove that line $HK$ and the line through $D$ perpendicular to $\\overline{BC}$ meet on $\\Gamma$.",
       "interaction": {
@@ -337,9 +362,10 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Miquel point",
-        "Angle chasing",
-        "Cyclic quadrilaterals"
+        "Circles",
+        "Concurrent circles",
+        "Angle Chasing",
+        "Quadrilaterals"
       ],
       "statement": "Problem:\n\nGiven a quadrilateral $A B C D$ extend $A D$ and $B C$ to meet at $E$ and $A B$ and $D C$ to meet at $F$. Draw the circumcircles of triangle $A B E$, $A D F$, $D C E$, and $B C F$. Prove that all four of these circles pass through a single point.",
       "interaction": {
@@ -361,14 +387,16 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Triangle centers: centroid, incenter, circumcenter, orthocenter, Euler line, nine-point circle",
+        "Triangle",
+        "Centers",
+        "Transformations",
         "Inversion",
+        "Angle Chasing",
         "Spiral similarity",
-        "Miquel point",
-        "Brocard point, symmedians",
-        "Polar triangles, harmonic conjugates",
-        "Circle of Apollonius",
-        "Angle chasing"
+        "Circles",
+        "Concurrent circles",
+        "Isogonal lines/points",
+        "Projective tools"
       ],
       "statement": "Let $ABC$ be a scalene triangle with incenter $I$. The incircle of $ABC$ touches $BC$, $CA$, $AB$ at points $D$, $E$, $F$, respectively. Let $P$ be the foot of the altitude from $D$ to $EF$, and let $M$ be the midpoint of $BC$. The rays $AP$ and $IP$ intersect the circumcircle of triangle $ABC$ again at points $G$ and $Q$, respectively. Show that the incenter of triangle $GQM$ coincides with $D$.",
       "interaction": {
@@ -390,11 +418,14 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
+        "Angle Chasing",
         "Tangents",
-        "Radical axis theorem",
-        "Miquel point",
+        "Circles",
+        "Radical axis",
+        "Concurrent circles",
+        "Transformations",
         "Inversion",
-        "Cyclic quadrilaterals"
+        "Quadrilaterals"
       ],
       "statement": "Problem:\n\nSuppose $\\omega$ is a circle centered at $O$ with radius $8$. Let $AC$ and $BD$ be perpendicular chords of $\\omega$. Let $P$ be a point inside quadrilateral $ABCD$ such that the circumcircles of triangles $ABP$ and $CDP$ are tangent, and the circumcircles of triangles $ADP$ and $BCP$ are tangent. If $AC=2\\sqrt{61}$ and $BD=6\\sqrt{7}$, then $OP$ can be expressed as $\\sqrt{a}-\\sqrt{b}$ for positive integers $a$ and $b$. Compute $100a+b$.",
       "interaction": {
@@ -416,11 +447,14 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Cyclic quadrilaterals",
-        "Miquel point",
+        "Quadrilaterals",
+        "Circles",
+        "Concurrent circles",
+        "Transformations",
         "Inversion",
-        "Angle chasing",
-        "Triangle trigonometry"
+        "Angle Chasing",
+        "Length chasing",
+        "Trigonometry"
       ],
       "statement": "Problem:\nLet $ABCDEF$ be a regular hexagon with center $O$ and side length $1$. Point $X$ is placed in the interior of the hexagon such that $\\angle BXC = \\angle AXE = 90^\\circ$. Compute all possible values of $OX$.",
       "interaction": {
@@ -442,11 +476,13 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Napoleon and Fermat points",
-        "Cyclic quadrilaterals",
-        "Radical axis theorem",
-        "Rotation",
-        "Angle chasing"
+        "Triangle",
+        "Centers",
+        "Quadrilaterals",
+        "Circles",
+        "Radical axis",
+        "Transformations",
+        "Angle Chasing"
       ],
       "statement": "Problem:\n\nEquilateral triangles $\\triangle ABD$, $\\triangle ACE$, and $\\triangle BCF$ are drawn outside $\\triangle ABC$ on each of its sides, with centers $G$, $H$, and $I$, respectively.\n\na) Prove that $\\triangle GHI$ is equilateral.\n\nb) Let $G'$, $H'$, and $I'$ be the reflections of $G$, $H$, and $I$ across $AB$, $BC$, and $CA$, respectively. Prove that $\\triangle GHI$ and $\\triangle G'H'I'$ have the same circumcenter.",
       "interaction": {
@@ -468,10 +504,11 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Napoleon and Fermat points",
-        "Rotation",
+        "Triangle",
+        "Centers",
+        "Transformations",
         "Homothety",
-        "Angle chasing"
+        "Angle Chasing"
       ],
       "statement": "Problem:\n\nEquilateral triangles $A B C_{1}$, $B C A_{1}$, $C A B_{1}$ are constructed outwards on the sides of a triangle $A B C$. Prove:\n\na. The centers of these three triangles form another equilateral triangle.\n\nb. Segments $A A_{1}$, $B B_{1}$, $C C_{1}$ are concurrent.\n\nc. Segments $A A_{1}$, $B B_{1}$, $C C_{1}$ have equal lengths.",
       "interaction": {
@@ -493,10 +530,12 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Triangle trigonometry",
-        "Napoleon and Fermat points",
-        "Vectors",
-        "Constructions and loci"
+        "Length chasing",
+        "Trigonometry",
+        "Triangle",
+        "Centers",
+        "Computational",
+        "Construction"
       ],
       "statement": "Problem:\nGiven positive real numbers $x$, $y$, and $z$ that satisfy the following system of equations:\n$$\n\\begin{aligned}\nx^{2}+y^{2}+x y &=1, \\\\\ny^{2}+z^{2}+y z &=4, \\\\\nz^{2}+x^{2}+z x &=5,\n\\end{aligned}\n$$\nfind $x+y+z$.",
       "interaction": {
@@ -518,11 +557,13 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Napoleon and Fermat points",
-        "Optimization in geometry",
-        "Angle chasing",
-        "Triangle trigonometry",
-        "Triangle inequalities"
+        "Triangle",
+        "Centers",
+        "Inequality",
+        "Geometric Inequalities",
+        "Angle Chasing",
+        "Length chasing",
+        "Trigonometry"
       ],
       "statement": "Problem:\n\nPoints $X$ and $Y$ are inside a unit square. The score of a vertex of the square is the minimum distance from that vertex to $X$ or $Y$. What is the minimum possible sum of the scores of the vertices of the square?",
       "interaction": {
@@ -544,10 +585,13 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Napoleon and Fermat points",
+        "Triangle",
+        "Centers",
+        "Transformations",
         "Inversion",
-        "Triangle trigonometry",
-        "Angle chasing"
+        "Length chasing",
+        "Trigonometry",
+        "Angle Chasing"
       ],
       "statement": "Problem:\nLet $a$, $b$ and $c$ be positive real numbers such that\n$$\n\\begin{aligned}\na^{2}+a b+b^{2} & =9 \\\\\nb^{2}+b c+c^{2} & =52 \\\\\nc^{2}+c a+a^{2} & =49\n\\end{aligned}\n$$\nCompute the value of $\\frac{49 b^{2}-33 b c+9 c^{2}}{a^{2}}$.",
       "interaction": {
@@ -569,11 +613,13 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Concurrency and Collinearity",
+        "Others",
+        "Concurrent lines",
+        "Angle Chasing",
         "Tangents",
-        "Triangle centers: centroid, incenter, circumcenter, orthocenter, Euler line, nine-point circle",
-        "Angle chasing",
-        "Distance chasing"
+        "Triangle",
+        "Centers",
+        "Length chasing"
       ],
       "statement": "Problem:\n\nLet $ABC$ be a triangle with $\\angle ACB = 90^{\\circ}$. The inscribed circle of $\\triangle ABC$ touches sides $AC$ and $BC$ at $D$ and $E$, respectively. On the circumscribed circle of $\\triangle ABC$, the midpoints of minor arcs $AC$ and $BC$ are respectively $P$ and $Q$. Prove that $D$, $E$, $P$, and $Q$ are all collinear.",
       "interaction": {
@@ -595,9 +641,10 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Concurrency and Collinearity",
-        "Spiral similarity",
-        "Angle chasing"
+        "Others",
+        "Concurrent lines",
+        "Angle Chasing",
+        "Spiral similarity"
       ],
       "statement": "Problem:\n\nLet $ABCD$ be a trapezoid with $AB \\parallel CD$. Let $M$ and $N$ be the respective midpoints of $AB$ and $CD$. Diagonals $AC$ and $BD$ meet at $P$, and lines $AD$ and $BC$ meet at $Q$. Prove that $M$, $N$, $P$, and $Q$ are collinear.",
       "interaction": {
@@ -619,11 +666,14 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Triangle centers: centroid, incenter, circumcenter, orthocenter, Euler line, nine-point circle",
+        "Triangle",
+        "Centers",
+        "Transformations",
         "Homothety",
+        "Angle Chasing",
         "Tangents",
-        "Concurrency and Collinearity",
-        "Angle chasing"
+        "Others",
+        "Concurrent lines"
       ],
       "statement": "Problem:\n\nLet $ABC$ be an acute scalene triangle with centroid $G$. The rays $BG$ and $CG$ meet the circumcircle of $ABC$ again at points $P$ and $Q$. Let $D$ denote the foot of the altitude from $A$ to $BC$. Suppose ray $GD$ meets the circumcircle of $ABC$ again at $E$. Show that the circumcircle of triangle $ADE$ lies on line $PQ$.",
       "interaction": {

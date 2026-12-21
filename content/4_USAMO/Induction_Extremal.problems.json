@@ -9,6 +9,7 @@
       "difficulty": "easy",
       "isStarred": true,
       "tags": [
+        "Local techniques",
         "Induction"
       ],
       "statement": "Find all functions $f\\colon \\mathbb{Z}_{>0}\rightarrow \\mathbb{Z}_{>0}$, such that $(n-1)^2<f(n)f(f(n))<n^2+n$ for every positive integer $n$.",
@@ -24,6 +25,7 @@
       "difficulty": "medium",
       "isStarred": false,
       "tags": [
+        "Local techniques",
         "Induction"
       ],
       "statement": "Assume that $k$ and $n$ are two positive integers. Prove that there exist positive integers $m_1 , \\dots , m_k$ such that $$1+\\frac{2^k-1}{n}=\\left(1+\\frac1{m_1}\\right)\\cdots \\left(1+\\frac1{m_k}\\right).$$",
@@ -39,6 +41,7 @@
       "difficulty": "hard",
       "isStarred": false,
       "tags": [
+        "Local techniques",
         "Induction"
       ],
       "statement": "Let $n$ be a positive integer.  Determine the size of the largest subset of $\\{ -n, -n+1, \\dots, n-1, n\\}$ which does not contain three elements $a$, $b$, $c$ (not necessarily distinct) satisfying $a+b+c=0$..",
@@ -54,8 +57,13 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Divisibility / Factorization",
-        "Induction / smoothing"
+        "Divisibility",
+        "Polynomials",
+        "Factorisation",
+        "Local techniques",
+        "Induction",
+        "Inequality",
+        "Smoothing"
       ],
       "statement": "Problem:\n\nLet $k$ and $n$ be positive integers such that $k < 2^{n+1} - 1$. Prove that there is a sum of exactly $n$ powers of $2$ that is divisible by $k$. (Example: if $k = 9$ and $n = 4$, then $2 + 4 + 16 + 32$ is divisible by $9$.)",
       "interaction": {
@@ -77,9 +85,11 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Linear and quadratic inequalities",
-        "Vectors",
-        "Induction / smoothing"
+        "Inequality",
+        "Computational",
+        "Local techniques",
+        "Induction",
+        "Smoothing"
       ],
       "statement": "Problem:\n\nGiven are $n+1$ real linear equations in $n$ variables (of the form $a_{1} x_{1}+a_{2} x_{2}+\\cdots+a_{n} x_{n}=a$). Prove that each $=$ sign can be replaced with either $\\leq$ or $\\geq$ so that the resulting $n+1$ inequalities have the following property: for every choice of real numbers $x_{1}, x_{2}, \\ldots, x_{n}$, at least one inequality is true.",
       "interaction": {
@@ -102,7 +112,10 @@
       "isStarred": false,
       "tags": [
         "Functional Equations",
-        "Induction / smoothing"
+        "Local techniques",
+        "Induction",
+        "Inequality",
+        "Smoothing"
       ],
       "statement": "Problem:\nFind all functions $f: \\mathbb{R} \\rightarrow \\mathbb{R}$ satisfying $f(x)+f(y) \\neq 0$ and\n$$\n\\frac{f(x)-f(x-y)}{f(x)+f(x+y)}+\\frac{f(x)-f(x+y)}{f(x)+f(x-y)}=0\n$$\nfor all $x, y \\in \\mathbb{R}$.",
       "interaction": {
@@ -124,9 +137,12 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Modular Arithmetic",
-        "Induction / smoothing",
-        "Algebraic properties of binomial coefficients"
+        "Modular arithmetic",
+        "Local techniques",
+        "Induction",
+        "Inequality",
+        "Smoothing",
+        "Counting"
       ],
       "statement": "Problem:\nProve that for $n \\geq 1$, the last $n+2$ digits of $11^{10^{n}}$ are $6000 \\ldots 0001$, with $n$ zeros between the 6 and the final 1.",
       "interaction": {
@@ -148,10 +164,13 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Sums and products",
-        "Telescoping series",
-        "Polynomial operations",
-        "Induction / smoothing"
+        "Sequences",
+        "Summation Methods",
+        "Polynomials",
+        "Local techniques",
+        "Induction",
+        "Inequality",
+        "Smoothing"
       ],
       "statement": "Problem:\nLet $d$ be a fixed positive integer. Prove that there exists a unique polynomial $S(n)$ such that for every integer $n \\geq 0$, $S(n) = \\sum_{k=0}^{n} k^{d} = 0^{d} + 1^{d} + \\cdots + n^{d}$. Also prove that $S(n)$ can be expressed in the form\n$$\nc_{0} + c_{1}(2n+1) + c_{2}(2n+2)^{2} + \\cdots + c_{d+1}(2n+1)^{d+1}\n$$\nwhere the $c_{i}$ are rational numbers such that $c_{i} c_{i+1} = 0$ for $i = 0, 1, \\ldots, d$.",
       "interaction": {
@@ -173,8 +192,11 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Constructions and loci",
-        "Induction / smoothing"
+        "Construction",
+        "Local techniques",
+        "Induction",
+        "Inequality",
+        "Smoothing"
       ],
       "statement": "Problem:\nShow that for each $n \\geq 17$ one can cut a square into $n$ smaller squares.",
       "interaction": {
@@ -196,8 +218,14 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Recursion, bijection",
-        "Induction / smoothing"
+        "Sequences",
+        "Recurrence Relations",
+        "Counting",
+        "Bijections",
+        "Local techniques",
+        "Induction",
+        "Inequality",
+        "Smoothing"
       ],
       "statement": "Problem:\n\nCall a positive integer one-full if it satisfies the following criteria:\n\na. Every digit is either $0$, $1$, or $2$.\n\nb. Out of every two consecutive digits, at least one of them is a $1$.\n\nFor $n \\geq 2$, calculate the number of $n$-digit one-full numbers. (Numbers beginning with the digit $0$ are not allowed.)",
       "interaction": {
@@ -219,8 +247,12 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Factorization techniques",
-        "Induction / smoothing"
+        "Polynomials",
+        "Factorisation",
+        "Local techniques",
+        "Induction",
+        "Inequality",
+        "Smoothing"
       ],
       "statement": "Problem:\n\nProve that for each $n \\geq 1$, there is a number $N$ having $n$ digits, each of which is either $1$ or $2$, such that $N$ is divisible by $2^{n}$.",
       "interaction": {
@@ -242,10 +274,15 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Greatest common divisors (gcd)",
-        "Polynomial operations",
-        "Recurrence relations",
-        "Induction / smoothing"
+        "Divisibility",
+        "GCD/LCM",
+        "Polynomials",
+        "Sequences",
+        "Recurrence Relations",
+        "Local techniques",
+        "Induction",
+        "Inequality",
+        "Smoothing"
       ],
       "statement": "Problem:\n\nLet $P(x)$ be a polynomial with integer coefficients. Let $a_{0}=0$ and for $i \\geq 0$ define $a_{i+1}=P\\left(a_{i}\\right)$. Prove that $\\operatorname{gcd}\\left(a_{m}, a_{n}\\right)=a_{\\gcd(m, n)}$ for any integers $m, n \\geq 1$.",
       "interaction": {
@@ -267,8 +304,13 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Coloring schemes, extremal arguments",
-        "Induction / smoothing"
+        "Global techniques",
+        "Colourings",
+        "Local techniques",
+        "Extremal principle",
+        "Induction",
+        "Inequality",
+        "Smoothing"
       ],
       "statement": "Problem:\n\nDraw a rectangle. Connect the midpoints of the opposite sides to get 4 congruent rectangles. Connect the midpoints of the lower right rectangle for a total of 7 rectangles. Repeat this process infinitely. Let $n$ be the minimum number of colors we can assign to the rectangles so that no two rectangles sharing an edge have the same color and $m$ be the minimum number of colors we can assign to the rectangles so that no two rectangles sharing a corner have the same color. Find the ordered pair $(n, m)$.",
       "interaction": {
@@ -290,10 +332,15 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Modular Arithmetic",
-        "Recursion, bijection",
-        "Induction / smoothing",
-        "Recurrence relations"
+        "Modular arithmetic",
+        "Sequences",
+        "Recurrence Relations",
+        "Counting",
+        "Bijections",
+        "Local techniques",
+        "Induction",
+        "Inequality",
+        "Smoothing"
       ],
       "statement": "Problem:\nLet $M_{n}$ be the number of integers $N$ such that\n(a) $0 \\leq N < 10^{n}$;\n(b) $N$ is divisible by $4$;\n(c) The sum of the digits of $N$ is also divisible by $4$.\nProve that $M_{n} \\neq 10^{n} / 16$ for all positive integers $n$.",
       "interaction": {
@@ -315,8 +362,13 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Induction / smoothing",
-        "Coloring schemes, extremal arguments"
+        "Local techniques",
+        "Induction",
+        "Inequality",
+        "Smoothing",
+        "Global techniques",
+        "Colourings",
+        "Extremal principle"
       ],
       "statement": "Problem:\n\nThe positive integers from $1$ to $100$ are written, in some order, in a $10 \\times 10$ square. In each row, the five smallest numbers are crossed out. In each column, the five largest numbers (including those that have already been crossed out) are circled. Prove that at least $25$ numbers will be circled but not crossed out.",
       "interaction": {
@@ -338,9 +390,13 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Recurrence relations",
-        "Sums and products",
-        "Induction / smoothing"
+        "Sequences",
+        "Recurrence Relations",
+        "Summation Methods",
+        "Local techniques",
+        "Induction",
+        "Inequality",
+        "Smoothing"
       ],
       "statement": "Problem:\nLet $a_{1}, a_{2}, a_{3}, \\ldots$ be an infinite sequence of positive real numbers such that for all $n \\geq 1$,\n$$\na_{n} \\leq a_{2 n}+a_{2 n+1}\n$$\nProve that there exists an $N \\geq 1$ such that\n$$\n\\sum_{n=1}^{N} a_{n}>1\n$$",
       "interaction": {
@@ -363,8 +419,11 @@
       "isStarred": false,
       "tags": [
         "Functional Equations",
-        "Injectivity / surjectivity",
-        "Induction / smoothing"
+        "Injectivity/Surjectivity",
+        "Local techniques",
+        "Induction",
+        "Inequality",
+        "Smoothing"
       ],
       "statement": "Problem:\n\nFind all functions $f: \\mathbb{Z} \\rightarrow \\mathbb{Z}$ such that $f(f(x)+y+1)=x+f(y)+1$ for every two integers $x$ and $y$.",
       "interaction": {
@@ -386,8 +445,10 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Induction / smoothing",
-        "Integers"
+        "Local techniques",
+        "Induction",
+        "Inequality",
+        "Smoothing"
       ],
       "statement": "Problem:\nProve that there exist pairwise distinct positive integers $a_{0}, a_{1}, a_{2}, \\ldots, a_{1000}$ such that\n$$\na_{0}! = a_{1}!\\, a_{2}!\\, \\ldots\\, a_{1000}!\n$$\nHere $n! = 1 \\times 2 \\times \\cdots \\times n$ as usual.",
       "interaction": {
@@ -409,8 +470,12 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Techniques: modulo, size analysis, order analysis, inequalities",
-        "Induction / smoothing"
+        "Modular arithmetic",
+        "Bounding",
+        "Local techniques",
+        "Induction",
+        "Inequality",
+        "Smoothing"
       ],
       "statement": "Problem:\nProve that for every positive integer $n$, there is an integer $x$ such that $x^{2}-17$ is divisible by $2^{n}$.",
       "interaction": {
@@ -432,8 +497,11 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Polynomial operations",
-        "Induction / smoothing"
+        "Polynomials",
+        "Local techniques",
+        "Induction",
+        "Inequality",
+        "Smoothing"
       ],
       "statement": "Problem:\nDetermine whether there exist two distinct finite subsets $A$ and $B$ of the reals such that for every polynomial $f$ of degree $2012$ with real coefficients,\n$$\n\\sum_{x \\in A} f(x) = \\sum_{x \\in B} f(x)\n$$",
       "interaction": {
@@ -455,10 +523,15 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Algebraic properties of binomial coefficients",
-        "Invariants / monovariants",
-        "Induction / smoothing",
-        "Coloring schemes, extremal arguments"
+        "Counting",
+        "Global techniques",
+        "Invariants/monovariants",
+        "Local techniques",
+        "Induction",
+        "Inequality",
+        "Smoothing",
+        "Colourings",
+        "Extremal principle"
       ],
       "statement": "Problem:\nA bulldozer is touring Pascal's triangle. It starts at the top of the triangle, at $\\left(\\begin{array}{l}0 \\\\ 0\\end{array}\\right)=1$. Each move, it travels to an adjacent positive integer, but can never return to a spot it has already visited. Moreover, if it has visited two numbers $a>b$, it may not visit $a+b$ or $a-b$. Finally, the bulldozer is confined to the first 140 rows of Pascal's triangle.\nProve that the bulldozer may visit at least 2017 numbers. (By convention, the $n$th row contains the entries $\\left(\\begin{array}{c}n-1 \\\\ k\\end{array}\\right)$ for $k=0, \\ldots, n-1$, hence the $n$th row has $n$ entries.)",
       "interaction": {
@@ -480,8 +553,13 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Coloring schemes, extremal arguments",
-        "Induction / smoothing"
+        "Global techniques",
+        "Colourings",
+        "Local techniques",
+        "Extremal principle",
+        "Induction",
+        "Inequality",
+        "Smoothing"
       ],
       "statement": "Problem:\nDetermine if it is possible to color each of the rational numbers either red or blue such that the following three conditions are all satisfied:\n(i) $x$ and $-x$ are opposite colors, for all rational $x \\neq 0$;\n(ii) $x$ and $1-x$ are opposite colors, for all rational $x \\neq 1 / 2$;\n(iii) $x$ and $1 / x$ are opposite colors, for all rational $x \\neq 0, \\pm 1$.",
       "interaction": {
@@ -503,9 +581,14 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Invariants / monovariants",
-        "Coloring schemes, extremal arguments",
-        "Induction / smoothing"
+        "Global techniques",
+        "Invariants/monovariants",
+        "Colourings",
+        "Local techniques",
+        "Extremal principle",
+        "Induction",
+        "Inequality",
+        "Smoothing"
       ],
       "statement": "Problem:\n\nFor which $n \\geq 3$ can an $n \\times n$ board with all four corners removed be tiled with \"L\" and \"J\" tetris pieces?",
       "interaction": {
@@ -528,7 +611,10 @@
       "isStarred": false,
       "tags": [
         "Functional Equations",
-        "Induction / smoothing"
+        "Local techniques",
+        "Induction",
+        "Inequality",
+        "Smoothing"
       ],
       "statement": "Problem:\nFind all functions $f: \\mathbb{R} \\rightarrow \\mathbb{R}$ such that\n$$\nf(x y+z)=f(x) f(y)+f(z)\n$$\nfor all real numbers $x$, $y$, and $z$.",
       "interaction": {
@@ -550,10 +636,16 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Induction / smoothing",
-        "Expected values",
-        "Sums and products",
-        "Coloring schemes, extremal arguments"
+        "Local techniques",
+        "Induction",
+        "Inequality",
+        "Smoothing",
+        "Global techniques",
+        "Probabilistic methods",
+        "Sequences",
+        "Summation Methods",
+        "Colourings",
+        "Extremal principle"
       ],
       "statement": "Problem:\nLet $A$ be a set of size $2023$. Find the maximum number of pairs of elements $x, y \\in A$ so that $x-y$ is a power of $e$.",
       "interaction": {

@@ -10,7 +10,8 @@
       "isStarred": true,
       "tags": [
         "Graph Theory",
-        "Invariants"
+        "Global techniques",
+        "Invariants/monovariants"
       ],
       "statement": "This is a 2005 USAMO problem focusing on graph theory and invariants. See the full problem statement on [AoPS](https://artofproblemsolving.com/wiki/index.php/2005_USAMO_Problems/Problem_3).",
       "solutionMetadata": {
@@ -41,7 +42,10 @@
       "isStarred": false,
       "tags": [
         "Graph Theory",
-        "Coloring schemes, extremal arguments"
+        "Global techniques",
+        "Colourings",
+        "Local techniques",
+        "Extremal principle"
       ],
       "statement": "Problem:\nA building has seven rooms numbered $1$ through $7$, all on one floor, and any number of doors connecting these rooms. These doors may be one-way, admitting motion in only one of the two directions, or two-way. In addition, there is a two-way door between room $1$ and the outside, and a treasure in room $7$. Your object is to choose the arrangement of the rooms and the locations of the doors in such a way that\n\na. it is possible to enter room $1$, reach the treasure, and make it back outside,\n\nb. the minimum number of steps required to do this (each step consisting of walking through a door) is as large as possible.",
       "interaction": {
@@ -63,7 +67,8 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Pigeonhole principle",
+        "Local techniques",
+        "Pigeonhole Principle",
         "Graph Theory"
       ],
       "statement": "Problem:\n\nThere are 25 people at a party and every pair of them is either friends or strangers. Prove that there are two people at the party who have the same number of friends.",
@@ -87,8 +92,10 @@
       "isStarred": false,
       "tags": [
         "Graph Theory",
-        "Counting two ways",
-        "Invariants / monovariants"
+        "Counting",
+        "Double Counting",
+        "Global techniques",
+        "Invariants/monovariants"
       ],
       "statement": "Problem:\nA house has several rooms. There are also several doors, each of which connects either one room to another or a room to the outside. Suppose that every room has an even number of doors leaving it. Prove that the number of outside entrance doors is even as well.",
       "interaction": {
@@ -110,7 +117,10 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Coloring schemes, extremal arguments",
+        "Global techniques",
+        "Colourings",
+        "Local techniques",
+        "Extremal principle",
         "Graph Theory"
       ],
       "statement": "Problem:\n\nHow many ways are there to color the five vertices of a regular 17-gon either red or blue, such that no two adjacent vertices of the polygon have the same color?",
@@ -134,8 +144,10 @@
       "isStarred": false,
       "tags": [
         "Graph Theory",
-        "Counting two ways",
-        "Invariants / monovariants"
+        "Counting",
+        "Double Counting",
+        "Global techniques",
+        "Invariants/monovariants"
       ],
       "statement": "Problem:\n\nThere are 1000 cities in the country of Euleria, and some pairs of cities are linked by dirt roads. It is possible to get from any city to any other city by traveling along these roads. Prove that the government of Euleria may pave some of the roads so that every city will have an odd number of paved roads leading out of it.",
       "interaction": {
@@ -158,7 +170,7 @@
       "isStarred": false,
       "tags": [
         "Graph Theory",
-        "Linear and quadratic inequalities"
+        "Inequality"
       ],
       "statement": "Problem:\n\nOn a distant planet, there are $2014$ cities, some pairs of which are connected by two-way roads. It turns out that the population of each city is the average of the populations of the cities to which it is connected by a single road, and moreover that it is possible to travel from every city to every other city by a sequence of roads.\nProve that all cities have the same population.",
       "interaction": {
@@ -180,7 +192,10 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Coloring schemes, extremal arguments",
+        "Global techniques",
+        "Colourings",
+        "Local techniques",
+        "Extremal principle",
         "Graph Theory"
       ],
       "statement": "Problem:\n\nEach of three schools contain $n$ students. Each student has at least $n+1$ friends among students of the other two schools. Prove that there are three students, all from different schools who are friends to each other. (Friendship is symmetric: If $A$ is a friend to $B$, then $B$ is a friend to $A$.)",
@@ -204,8 +219,11 @@
       "isStarred": false,
       "tags": [
         "Graph Theory",
-        "Coloring schemes, extremal arguments",
-        "Invariants / monovariants"
+        "Global techniques",
+        "Colourings",
+        "Local techniques",
+        "Extremal principle",
+        "Invariants/monovariants"
       ],
       "statement": "Problem:\n\nBildert works in a cubicle in an office which consists of 27 cubicles arranged in a $3 \\times 3 \\times 3$ cube. Any two cubicles sharing a wall have a connecting door on this wall; for example, the corner cubicles have exactly 3 doors, while the center cubicle has 6 doors: one on each wall, one on the floor, and one on the ceiling. If Bildert starts at the central cubicle, can he visit each of the other 26 cubicles exactly once (i.e. without revisiting any cubicles)?",
       "interaction": {
@@ -227,8 +245,9 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Linear and quadratic inequalities",
-        "Jensen / smoothing",
+        "Inequality",
+        "Convex/Concavity",
+        "Smoothing",
         "Graph Theory"
       ],
       "statement": "Problem:\nLet $a, b, c, d, e, f$ be positive integers, each at least $2$, whose sum is $S$. Prove that\n$$\na(a-1)+b(b-1)+c(c-1)+d(d-1)+e(e-1)+f(f-1) \\leq (S-10)(S-11)+10.\n$$\nWhen is equality achieved?",
@@ -252,8 +271,11 @@
       "isStarred": false,
       "tags": [
         "Graph Theory",
-        "Coloring schemes, extremal arguments",
-        "Invariants / monovariants"
+        "Global techniques",
+        "Colourings",
+        "Local techniques",
+        "Extremal principle",
+        "Invariants/monovariants"
       ],
       "statement": "Problem:\n\nIn the UC Berkeley bureaucratic hierarchy, certain administrators report to certain other administrators. It so happens that if $A$ reports to $B$ and $B$ reports to $C$, then $C$ reports to $A$. Also, administrators do not report to themselves. Prove that all the administrators can be divided into three disjoint groups $X, Y, Z$ so that, if $A$ reports to $B$, then either $A$ is in $X$ and $B$ is in $Y$, or $A$ is in $Y$ and $B$ is in $Z$, or $A$ is in $Z$ and $B$ is in $X$.",
       "interaction": {
@@ -276,8 +298,11 @@
       "isStarred": false,
       "tags": [
         "Graph Theory",
-        "Coloring schemes, extremal arguments",
-        "Linear and quadratic inequalities"
+        "Global techniques",
+        "Colourings",
+        "Local techniques",
+        "Extremal principle",
+        "Inequality"
       ],
       "statement": "Problem:\n\nThere are 10 cities in a state, and some pairs of cities are connected by roads. There are 40 roads altogether. A city is called a \"hub\" if it is directly connected to every other city. What is the largest possible number of hubs?",
       "interaction": {
@@ -300,7 +325,10 @@
       "isStarred": false,
       "tags": [
         "Graph Theory",
-        "Coloring schemes, extremal arguments"
+        "Global techniques",
+        "Colourings",
+        "Local techniques",
+        "Extremal principle"
       ],
       "statement": "Problem:\nA teacher must divide 221 apples evenly among 403 students. What is the minimal number of pieces into which she must cut the apples? (A whole uncut apple counts as one piece.)",
       "interaction": {
@@ -323,8 +351,12 @@
       "isStarred": false,
       "tags": [
         "Graph Theory",
-        "Coloring schemes, extremal arguments",
-        "Enumeration with symmetry"
+        "Global techniques",
+        "Colourings",
+        "Local techniques",
+        "Extremal principle",
+        "Counting",
+        "Symmetry"
       ],
       "statement": "Problem:\nA quagga is an extinct chess piece whose move is like a knight's, but much longer: it can move 6 squares in any direction (up, down, left, or right) and then 5 squares in a perpendicular direction. Find the number of ways to place 51 quaggas on an $8 \\times 8$ chessboard in such a way that no quagga attacks another. (Since quaggas are naturally belligerent creatures, a quagga is considered to attack quaggas on any squares it can move to, as well as any other quaggas on the same square.)",
       "interaction": {
@@ -369,7 +401,10 @@
       "isStarred": false,
       "tags": [
         "Graph Theory",
-        "Coloring schemes, extremal arguments"
+        "Global techniques",
+        "Colourings",
+        "Local techniques",
+        "Extremal principle"
       ],
       "statement": "Problem:\n\nNASA has proposed populating Mars with $2,004$ settlements. The only way to get from one settlement to another will be by a connecting tunnel. A bored bureaucrat draws on a map of Mars, randomly placing $N$ tunnels connecting the settlements in such a way that no two settlements have more than one tunnel connecting them. What is the smallest value of $N$ that guarantees that, no matter how the tunnels are drawn, it will be possible to travel between any two settlements?",
       "interaction": {
@@ -392,8 +427,12 @@
       "isStarred": false,
       "tags": [
         "Graph Theory",
-        "Counting two ways",
-        "Coloring schemes, extremal arguments"
+        "Counting",
+        "Double Counting",
+        "Global techniques",
+        "Colourings",
+        "Local techniques",
+        "Extremal principle"
       ],
       "statement": "Problem:\nYou would like to provide airline service to the 10 cities in the nation of Schizophrenia, by instituting a certain number of two-way routes between cities. Unfortunately, the government is about to divide Schizophrenia into two warring countries of five cities each, and you don't know which cities will be in each new country. All airplane service between the two new countries will be discontinued. However, you want to make sure that you set up your routes so that, for any two cities in the same new country, it will be possible to get from one city to the other (without leaving the country).\nWhat is the minimum number of routes you must set up to be assured of doing this, no matter how the government divides up the country?",
       "interaction": {
@@ -416,8 +455,8 @@
       "isStarred": false,
       "tags": [
         "Graph Theory",
-        "Euler characteristic: V-E+F",
-        "Invariants / monovariants"
+        "Global techniques",
+        "Invariants/monovariants"
       ],
       "statement": "Problem:\nWe have a polyhedron such that an ant can walk from one vertex to another, traveling only along edges, and traversing every edge exactly once. What is the smallest possible total number of vertices, edges, and faces of this polyhedron?",
       "interaction": {
@@ -440,8 +479,13 @@
       "isStarred": false,
       "tags": [
         "Graph Theory",
-        "Coloring schemes, extremal arguments",
-        "Induction / smoothing"
+        "Global techniques",
+        "Colourings",
+        "Local techniques",
+        "Extremal principle",
+        "Induction",
+        "Inequality",
+        "Smoothing"
       ],
       "statement": "An *animal* with $n$ cells is a connected figure consisting of $n$ equal-sized square cells. Animals are also called *polyominoes*. They can be defined inductively. Two cells are *adjacent* if they share a complete edge. A single cell is an animal, and given an animal with $n$-cells, one with $n+1$ cells is obtained by adjoining a new cell by making it adjacent to one or more existing cells.\n\nA dinosaur is an animal with at least $2007$ cells. It is said to be primitive if its cells cannot be partitioned into two or more dinosaurs. Find with proof the maximum number of cells in a primitive dinosaur.\n\n![](attached_image_1.png)",
       "interaction": {
@@ -464,8 +508,9 @@
       "isStarred": false,
       "tags": [
         "Graph Theory",
-        "Enumeration with symmetry",
-        "Counting two ways"
+        "Counting",
+        "Symmetry",
+        "Double Counting"
       ],
       "statement": "Problem:\nA set of six edges of a regular octahedron is called Hamiltonian cycle if the edges in some order constitute a single continuous loop that visits each vertex exactly once. How many ways are there to partition the twelve edges into two Hamiltonian cycles?\n\n![](attached_image_1.png)",
       "interaction": {
@@ -488,8 +533,13 @@
       "isStarred": false,
       "tags": [
         "Graph Theory",
-        "Coloring schemes, extremal arguments",
-        "Induction / smoothing"
+        "Global techniques",
+        "Colourings",
+        "Local techniques",
+        "Extremal principle",
+        "Induction",
+        "Inequality",
+        "Smoothing"
       ],
       "statement": "Problem:\n\nIn a connected graph, it is possible to reach any vertex from any other vertex by following the edges. A tree is a connected graph with $n$ vertices and $n-1$ edges for some positive integer $n$. Suppose $n \\geq 2$. What is the chromatic number of a tree having $n$ vertices? Prove your answer.",
       "interaction": {
@@ -512,8 +562,11 @@
       "isStarred": false,
       "tags": [
         "Graph Theory",
-        "Coloring schemes, extremal arguments",
-        "Prime numbers"
+        "Global techniques",
+        "Colourings",
+        "Local techniques",
+        "Extremal principle",
+        "Primes"
       ],
       "statement": "Problem:\n\nLet $P$ be a graph with one vertex $v_{n}$ for each positive integer $n$. If $a < b$, then an edge connects vertices $v_{a}$ and $v_{b}$ if and only if $\\frac{b}{a}$ is a prime number. What is the chromatic number of $P$? Prove your answer.",
       "interaction": {
@@ -536,7 +589,10 @@
       "isStarred": false,
       "tags": [
         "Graph Theory",
-        "Coloring schemes, extremal arguments"
+        "Global techniques",
+        "Colourings",
+        "Local techniques",
+        "Extremal principle"
       ],
       "statement": "Problem:\n\nLet $T$ be a graph with one vertex $v_{n}$ for every integer $n$. An edge connects $v_{a}$ and $v_{b}$ if $|a-b|$ is a power of two. What is the chromatic number of $T$? Prove your answer.",
       "interaction": {
@@ -559,9 +615,14 @@
       "isStarred": false,
       "tags": [
         "Graph Theory",
-        "Pigeonhole principle",
-        "Induction / smoothing",
-        "Coloring schemes, extremal arguments"
+        "Local techniques",
+        "Pigeonhole Principle",
+        "Induction",
+        "Inequality",
+        "Smoothing",
+        "Global techniques",
+        "Colourings",
+        "Extremal principle"
       ],
       "statement": "Problem:\nLet $n \\geq 3$ be a positive integer. A triangulation of a convex $n$-gon is a set of $n-3$ of its diagonals which do not intersect in the interior of the polygon. Along with the $n$ sides, these diagonals separate the polygon into $n-2$ disjoint triangles. Any triangulation can be viewed as a graph: the vertices of the graph are the corners of the polygon, and the $n$ sides and $n-3$ diagonals are the edges.\nFor a fixed $n$-gon, different triangulations correspond to different graphs. Prove that all of these graphs have the same chromatic number.",
       "interaction": {

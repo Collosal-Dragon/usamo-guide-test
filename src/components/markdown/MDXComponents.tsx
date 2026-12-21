@@ -9,6 +9,7 @@ import FocusProblem from './FocusProblem';
 import HTMLComponents from './HTMLComponents';
 import { IncompleteSection } from './IncompleteSection';
 import Info from './Info';
+import IntuitionsAndProblems from './IntuitionsAndProblems';
 import {
   CPPOnly,
   CPPSection,
@@ -101,6 +102,7 @@ export const components = {
   Warning,
   Optional,
   Problems: ProblemsList,
+  IntuitionsAndProblems,
   FocusProblem,
   Resources: ResourcesList,
   DivisionList,

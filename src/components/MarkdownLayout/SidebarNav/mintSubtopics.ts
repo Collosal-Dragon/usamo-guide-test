@@ -1,0 +1,157 @@
+import MODULE_ORDERING, { SectionID } from '../../../../content/ordering';
+
+/**
+ * MINT (math-intuitions.org) main topics and their subtopics, in MINT's order.
+ *
+ * The Olympiad sidebar shows every subtopic here under its main topic. A
+ * subtopic links to its lesson when `content/ordering.ts` has a chapter with
+ * the same `group` and `name`; otherwise it opens the site's blank page that
+ * shows only that subtopic on MINT (src/pages/usamo/mint/[...].tsx).
+ */
+export const MINT_HOME = 'https://math-intuitions.org/';
+
+export interface MintMainTopic {
+  name: string;
+  url: string;
+  subtopics: string[];
+}
+
+export const MINT_SECTION: SectionID = 'usamo';
+
+export const MINT_TOPICS: MintMainTopic[] = [
+  {
+    name: 'Algebra',
+    url: 'https://math-intuitions.org/algebra',
+    subtopics: [
+      'Functional Equations',
+      'Inequality',
+      'Sequences',
+      'Polynomials',
+      'Others',
+    ],
+  },
+  {
+    name: 'Geometry',
+    url: 'https://math-intuitions.org/geometry',
+    subtopics: [
+      'Angle Chasing',
+      'Circles',
+      'Triangle',
+      'Quadrilaterals',
+      'Length chasing',
+      'Symmetry',
+      'Transformations',
+      'Computational',
+      'Projective tools',
+      'Construction',
+      'Simplification',
+      'Others',
+    ],
+  },
+  {
+    name: 'Combinatorics',
+    url: 'https://math-intuitions.org/combinatorics',
+    subtopics: [
+      'Counting',
+      'Local techniques',
+      'Global techniques',
+      'Graph Theory',
+      'Grids',
+      'Processes',
+      'Constructive processes',
+      'Bounding',
+      'Others',
+    ],
+  },
+  {
+    name: 'Number Theory',
+    url: 'https://math-intuitions.org/number-theory',
+    subtopics: [
+      'Divisibility',
+      'Primes',
+      'Modular arithmetic',
+      'Special functions',
+      'P-adic valuation',
+      'Diophantines',
+      'Descent',
+      'Expressions',
+      'Bounding',
+      'Integer polynomials',
+      'Constructions',
+      'Others',
+    ],
+  },
+  {
+    name: 'Problem Solving',
+    url: 'https://math-intuitions.org/problem-solving',
+    subtopics: [
+      'Symmetry',
+      'Equality case',
+      'Generalisation',
+      'Reduction',
+      'Equivalent statements',
+      'Competition mentality',
+      'General advice',
+    ],
+  },
+];
+
+/** MINT's own slug rule, e.g. 'P-adic valuation' -> 'p-adic-valuation'. */
+export function mintSlug(s: string): string {
+  return s
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '');
+}
+
+/**
+ * MINT page for a subtopic: the main topic's page filtered to that subtopic
+ * (MINT reads `?sub=`). Falls back to the main topic page, then MINT's home.
+ */
+export function mintSubtopicUrl(mainTopic: string, subtopic?: string): string {
+  const topic = MINT_TOPICS.find(t => t.name === mainTopic);
+  if (!topic) return MINT_HOME;
+  if (!subtopic || !topic.subtopics.includes(subtopic)) return topic.url;
+  return `${topic.url}?sub=${mintSlug(subtopic)}`;
+}
+
+/** MINT page for a lesson, from its chapter in the Olympiad lesson list. */
+export function mintUrlForModule(moduleId: string | undefined): string {
+  if (!moduleId) return MINT_HOME;
+  const chapter = MODULE_ORDERING[MINT_SECTION].find(c =>
+    c.items.includes(moduleId)
+  );
+  if (!chapter?.group) return MINT_HOME;
+  return mintSubtopicUrl(chapter.group, chapter.name);
+}
+
+/** Path prefix of the site's blank pages that show one MINT subtopic. */
+export const MINT_PAGE_PREFIX = '/usamo/mint';
+
+/** Site path of the blank page showing a subtopic's MINT page. */
+export function mintPagePath(mainTopic: string, subtopic: string): string {
+  return `${MINT_PAGE_PREFIX}/${mintSlug(mainTopic)}/${mintSlug(subtopic)}/`;
+}
+
+/** Reverse of mintPagePath: the main topic and subtopic named by its slugs. */
+export function findMintSubtopic(
+  mainTopicSlug: string,
+  subtopicSlug: string
+): { mainTopic: string; subtopic: string } | null {
+  const topic = MINT_TOPICS.find(t => mintSlug(t.name) === mainTopicSlug);
+  const subtopic = topic?.subtopics.find(s => mintSlug(s) === subtopicSlug);
+  return topic && subtopic ? { mainTopic: topic.name, subtopic } : null;
+}
+
+/**
+ * Author shown under the title of each blank MINT subtopic page, keyed by
+ * "<main topic>/<subtopic>", e.g. 'Number Theory/Primes': 'Jane Doe'.
+ * Subtopics not listed show MINT_AUTHOR_PLACEHOLDER.
+ */
+export const MINT_AUTHORS: Record<string, string> = {};
+
+export const MINT_AUTHOR_PLACEHOLDER = '_';
+
+export function mintAuthor(mainTopic: string, subtopic: string): string {
+  return MINT_AUTHORS[`${mainTopic}/${subtopic}`] ?? MINT_AUTHOR_PLACEHOLDER;
+}

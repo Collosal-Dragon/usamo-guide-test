@@ -9,8 +9,7 @@
       "difficulty": "Insane",
       "isStarred": true,
       "tags": [
-        "Number Theory",
-        "Orders"
+        "Modular arithmetic"
       ],
       "statement": "This is a 2011 USAMO problem focusing on number theory and orders. See the full problem statement on [AoPS](https://artofproblemsolving.com/wiki/index.php/2011_USAMO_Problems/Problem_4).",
       "solutionMetadata": {
@@ -24,9 +23,7 @@
       "source": "USAMO",
       "difficulty": "Very Hard",
       "isStarred": false,
-      "tags": [
-        "Number Theory"
-      ],
+      "tags": [],
       "statement": "This is a 2016 USAMO problem focusing on number theory. See the full problem statement on [AoPS](https://artofproblemsolving.com/wiki/index.php/2016_USAMO_Problems/Problem_2).",
       "solutionMetadata": {
         "kind": "none"
@@ -40,8 +37,10 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Infinite descent / root flipping",
-        "Techniques: modulo, size analysis, order analysis, inequalities"
+        "Descent",
+        "Vieta Jumping",
+        "Modular arithmetic",
+        "Bounding"
       ],
       "statement": "Problem:\n\nDetermine all triples $(x, y, n)$ of integers such that $x^{2} + 2 y^{2} = 2^{n}$.",
       "interaction": {
@@ -63,9 +62,10 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Pell's equations",
-        "Infinite descent / root flipping",
-        "Quadratic fields"
+        "Diophantines",
+        "Pell’s equation",
+        "Descent",
+        "Vieta Jumping"
       ],
       "statement": "Problem:\n\nFind all pairs of integers $x, y$ such that $2 x^{2} - 6 x y + 3 y^{2} = -1$.",
       "interaction": {
@@ -87,8 +87,11 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Infinite descent / root flipping",
-        "Techniques: modulo, size analysis, order analysis, inequalities",
+        "Descent",
+        "Vieta Jumping",
+        "Modular arithmetic",
+        "Bounding",
+        "Computational",
         "Complex numbers"
       ],
       "statement": "Problem:\nLet $x$, $y$, and $z$ be positive integers satisfying $x y = z^{2} + 1$. Prove that there are integers $a$, $b$, $c$, and $d$ such that $x = a^{2} + b^{2}$, $y = c^{2} + d^{2}$, and $z = a c + b d$.",
@@ -111,10 +114,13 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Recurrence relations",
-        "Greatest common divisors (gcd)",
-        "Infinite descent / root flipping",
-        "Linear and quadratic inequalities"
+        "Sequences",
+        "Recurrence Relations",
+        "Divisibility",
+        "GCD/LCM",
+        "Descent",
+        "Vieta Jumping",
+        "Inequality"
       ],
       "statement": "Problem:\n\nThe real positive numbers $a_{1}, a_{2}, \\ldots, a_{n}, \\ldots$ satisfy the relation $a_{n+1}^{2}=a_{n}+1$ for all $n=1,2, \\ldots$ Prove that at least one of the $a_{i}$'s must be an irrational number.",
       "interaction": {
@@ -136,9 +142,12 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
+        "Computational",
         "Cartesian coordinates",
-        "Infinite descent / root flipping",
-        "Techniques: modulo, size analysis, order analysis, inequalities"
+        "Descent",
+        "Vieta Jumping",
+        "Modular arithmetic",
+        "Bounding"
       ],
       "statement": "Problem:\n\nAn equilateral triangle in the coordinate plane has vertices $(a, b)$, $(c, d)$, $(e, f)$. Prove that $a, b, c, d, e, f$ cannot all be integers.",
       "interaction": {
@@ -160,11 +169,16 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Pell's equations",
-        "Infinite descent / root flipping",
-        "Techniques: modulo, size analysis, order analysis, inequalities",
-        "Greatest common divisors (gcd)",
-        "Recurrence relations"
+        "Diophantines",
+        "Pell’s equation",
+        "Descent",
+        "Vieta Jumping",
+        "Modular arithmetic",
+        "Bounding",
+        "Divisibility",
+        "GCD/LCM",
+        "Sequences",
+        "Recurrence Relations"
       ],
       "statement": "Find all pairs of nonnegative integers $(m, n)$ such that\n$$\n(m + n - 5)^2 = 9mn.\n$$",
       "interaction": {
@@ -186,10 +200,12 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Techniques: modulo, size analysis, order analysis, inequalities",
-        "Infinite descent / root flipping",
-        "Factorization techniques",
-        "Polynomial operations"
+        "Modular arithmetic",
+        "Bounding",
+        "Descent",
+        "Vieta Jumping",
+        "Polynomials",
+        "Factorisation"
       ],
       "statement": "Problem:\n\nLet $x$, $y$, $n$ be positive integers with $n > 1$. How many ordered triples $(x, y, n)$ of solutions are there to the equation $x^{n} - y^{n} = 2^{100}$?",
       "interaction": {
@@ -211,9 +227,11 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Greatest common divisors (gcd)",
-        "Infinite descent / root flipping",
-        "Polynomial operations"
+        "Divisibility",
+        "GCD/LCM",
+        "Descent",
+        "Vieta Jumping",
+        "Polynomials"
       ],
       "statement": "Let $a$ and $b$ be positive integers. Show that if $4ab - 1$ divides $(4a^2 - 1)^2$, then $a = b$.",
       "interaction": {
@@ -235,9 +253,12 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Infinite descent / root flipping",
-        "Techniques: modulo, size analysis, order analysis, inequalities",
-        "Vieta's formulas"
+        "Descent",
+        "Vieta Jumping",
+        "Modular arithmetic",
+        "Bounding",
+        "Polynomials",
+        "Roots"
       ],
       "statement": "Find all pairs of positive integers $(m, n)$ such that $mn - 1$ divides $(n^2 - n + 1)^2$.",
       "interaction": {
@@ -259,8 +280,10 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Infinite descent / root flipping",
-        "Vieta's formulas"
+        "Descent",
+        "Vieta Jumping",
+        "Polynomials",
+        "Roots"
       ],
       "statement": "Problem:\nProve that there are infinitely many pairs of positive integers $(m, n)$ such that\n$$\n\\frac{m+1}{n}+\\frac{n+1}{m}\n$$\nis an integer.",
       "interaction": {
@@ -282,9 +305,11 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Infinite descent / root flipping",
-        "Techniques: modulo, size analysis, order analysis, inequalities",
-        "Quadratic functions"
+        "Descent",
+        "Vieta Jumping",
+        "Modular arithmetic",
+        "Bounding",
+        "Polynomials"
       ],
       "statement": "Problem:\n\nConsider all ordered pairs of integers $(a, b)$ such that $1 \\leq a \\leq b \\leq 100$ and\n$$\n\\frac{(a+b)(a+b+1)}{a b}\n$$\nis an integer.\nAmong these pairs, find the one with largest value of $b$. If multiple pairs have this maximal value of $b$, choose the one with largest $a$. For example choose $(3,85)$ over $(2,85)$ over $(4,84)$. Note that your answer should be an ordered pair.",
       "interaction": {
@@ -306,8 +331,10 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Invariants / monovariants",
-        "Infinite descent / root flipping"
+        "Global techniques",
+        "Invariants/monovariants",
+        "Descent",
+        "Vieta Jumping"
       ],
       "statement": "Problem:\nFind all the ways which one can assign an integer to each vertex of a $100$-gon subject to the following condition: among any three consecutive numbers written down, one of the numbers is the sum of the other two.",
       "interaction": {
@@ -329,11 +356,13 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Vieta's formulas",
-        "Recurrence relations",
-        "Floors and ceilings",
-        "Telescoping series",
-        "Infinite descent / root flipping"
+        "Polynomials",
+        "Roots",
+        "Sequences",
+        "Recurrence Relations",
+        "Summation Methods",
+        "Descent",
+        "Vieta Jumping"
       ],
       "statement": "Problem:\n\nThe sequence of integers $\\{a_{i}\\}_{i=0}^{\\infty}$ satisfies $a_{0}=3$, $a_{1}=4$, and\n$$\na_{n+2}=a_{n+1} a_{n}+\\left\\lceil\\sqrt{a_{n+1}^{2}-1} \\sqrt{a_{n}^{2}-1}\\right\\rceil\n$$\nfor $n \\geq 0$. Evaluate the sum\n$$\n\\sum_{n=0}^{\\infty}\\left(\\frac{a_{n+3}}{a_{n+2}}-\\frac{a_{n+2}}{a_{n}}+\\frac{a_{n+1}}{a_{n+3}}-\\frac{a_{n}}{a_{n+1}}\\right) .\n$$",
       "interaction": {
@@ -355,8 +384,8 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Quadratic residues",
-        "Quadratic reciprocity"
+        "Modular arithmetic",
+        "Quadratic residues"
       ],
       "statement": "Problem:\n\nFor odd primes $p$, let $f(p)$ denote the smallest positive integer $a$ for which there does not exist an integer $n$ satisfying $p \\mid n^{2}-a$. Estimate $N$, the sum of $f(p)^{2}$ over the first $10^{5}$ odd primes $p$.\n\nAn estimate of $E>0$ will receive $\\left\\lfloor 22 \\min (N / E, E / N)^{3}\\right\\rfloor$ points.\n\nProposed by: Michael Ren",
       "interaction": {
@@ -378,10 +407,9 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
+        "Modular arithmetic",
         "Quadratic residues",
-        "Quadratic reciprocity",
-        "Quadratic forms",
-        "Prime numbers"
+        "Primes"
       ],
       "statement": "Problem:\n\nLet $p > 5$ be a prime number. Show that there exists a prime number $q < p$ and a positive integer $n$ such that $p$ divides $n^{2} - q$.",
       "interaction": {
@@ -404,11 +432,11 @@
       "isStarred": false,
       "tags": [
         "Polynomials",
-        "Vieta's formulas",
-        "Polynomials mod p",
+        "Roots",
+        "Integer polynomials",
+        "Modular arithmetic",
         "Chinese remainder theorem",
-        "Quadratic residues",
-        "Quadratic reciprocity"
+        "Quadratic residues"
       ],
       "statement": "Problem:\n\nA polynomial $f \\in \\mathbb{Z}[x]$ is called splitty if and only if for every prime $p$, there exist polynomials $g_p, h_p \\in \\mathbb{Z}[x]$ with $\\operatorname{deg} g_p, \\operatorname{deg} h_p < \\operatorname{deg} f$ and all coefficients of $f - g_p h_p$ are divisible by $p$. Compute the sum of all positive integers $n \\leq 100$ such that the polynomial $x^4 + 16 x^2 + n$ is splitty.\n\nProposed by: Pitchayut Saengrungkongka",
       "interaction": {
@@ -430,12 +458,16 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
+        "Modular arithmetic",
         "Quadratic residues",
-        "Quadratic reciprocity",
-        "Fermat / Euler / Wilson theorems",
-        "Polynomials mod p",
-        "Injectivity / surjectivity",
-        "Recurrence relations"
+        "Fermat’s little theorem",
+        "Euler’s theorem",
+        "Wilson’s theorem",
+        "Integer polynomials",
+        "Functional Equations",
+        "Injectivity/Surjectivity",
+        "Sequences",
+        "Recurrence Relations"
       ],
       "statement": "Problem:\nLet $\\mathbb{Z}$ be the set of integers. Determine, with proof, all primes $p$ for which there exists a function $f\\colon \\mathbb{Z}\\to \\mathbb{Z}$ such that for any integer $x$,\n\n$f(x + p) = f(x)$ and $p$ divides $f(x + f(x)) - x$.",
       "interaction": {
@@ -457,9 +489,10 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Pell's equations",
-        "Infinite descent / root flipping",
-        "Quadratic fields"
+        "Diophantines",
+        "Pell’s equation",
+        "Descent",
+        "Vieta Jumping"
       ],
       "statement": "Problem:\n\nFind all pairs of integers $x, y$ such that $2 x^{2} - 6 x y + 3 y^{2} = -1$.",
       "interaction": {
@@ -481,11 +514,12 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Greatest common divisors (gcd)",
-        "Unique factorization",
-        "Quadratic fields",
-        "Cyclic quadrilaterals",
-        "Triangle trigonometry"
+        "Divisibility",
+        "GCD/LCM",
+        "Primes",
+        "Quadrilaterals",
+        "Length chasing",
+        "Trigonometry"
       ],
       "statement": "Let $a > b > c > d$ be positive integers and suppose\n$$\nac + bd = (b + d + a - c)(b + d - a + c).\n$$\nProve that $ab + cd$ is not prime.",
       "interaction": {
@@ -507,9 +541,10 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Techniques: modulo, size analysis, order analysis, inequalities",
-        "Recurrence relations",
-        "Quadratic fields"
+        "Modular arithmetic",
+        "Bounding",
+        "Sequences",
+        "Recurrence Relations"
       ],
       "statement": "Problem:\nLet $k$ be a positive integer. Prove that there exist integers $x$ and $y$, neither of which is divisible by $3$, such that $x^{2} + 2y^{2} = 3^{k}$.",
       "interaction": {
@@ -531,10 +566,9 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Prime numbers",
-        "Quadratic fields",
-        "Techniques: modulo, size analysis, order analysis, inequalities",
-        "Other"
+        "Primes",
+        "Modular arithmetic",
+        "Bounding"
       ],
       "statement": "Problem:\n\nShow that $x^{2}+y^{2}=z^{5}+z$ has infinitely many relatively prime integer solutions.",
       "interaction": {
@@ -556,12 +590,15 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Polynomial interpolation: Newton, Lagrange",
+        "Polynomials",
+        "Coefficients",
+        "Computational",
         "Complex numbers",
+        "Modular arithmetic",
         "Quadratic residues",
-        "Greatest common divisors (gcd)",
-        "Quadratic fields",
-        "Unique factorization"
+        "Divisibility",
+        "GCD/LCM",
+        "Primes"
       ],
       "statement": "Problem:\n\nAcross all polynomials $P$ such that $P(n)$ is an integer for all integers $n$, determine, with proof, all possible values of $P(i)$, where $i^{2} = -1$.",
       "interaction": {
@@ -583,11 +620,11 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Techniques: modulo, size analysis, order analysis, inequalities",
+        "Modular arithmetic",
+        "Bounding",
         "Quadratic residues",
-        "Determinants",
-        "Complex numbers in geometry",
-        "Quadratic fields"
+        "Computational",
+        "Complex numbers"
       ],
       "statement": "Problem:\nProve that there exists a real number $\\varepsilon > 0$ such that there are infinitely many sequences of integers $0 < a_1 < a_2 < \\dots < a_{2025}$ satisfying\n$$\n\\text{gcd}(a_1^2 + 1, a_2^2 + 1, \\dots, a_{2025}^2 + 1) > a_{2025}^{1+\\varepsilon}.\n$$",
       "interaction": {

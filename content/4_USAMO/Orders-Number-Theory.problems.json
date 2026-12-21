@@ -9,8 +9,7 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Modular Arithmetic",
-        "Multiplicative order"
+        "Modular arithmetic"
       ],
       "statement": "Problem:\nCalculate, with proof, the last digit of\n\n$$\n3^{3^{3^{3^{3}}}}\n$$",
       "interaction": {
@@ -32,7 +31,7 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Multiplicative order"
+        "Modular arithmetic"
       ],
       "statement": "Problem:\nWhat is the remainder when $2^{2001}$ is divided by $2^{7}-1$?",
       "interaction": {
@@ -54,8 +53,9 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Multiplicative order",
-        "Factorization techniques"
+        "Modular arithmetic",
+        "Polynomials",
+        "Factorisation"
       ],
       "statement": "Problem:\n\n$p$ is a prime number such that the period of its decimal reciprocal is $200$. That is,\n\n$$\n\\frac{1}{p}=0 . X X X X \\ldots\n$$\n\nfor some block of $200$ digits $X$, but\n\n$$\n\\frac{1}{p} \\neq 0 . Y Y Y Y \\ldots\n$$\n\nfor all blocks $Y$ with less than $200$ digits. Find the $101$st digit, counting from the left, of $X$.",
       "interaction": {
@@ -77,9 +77,11 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
+        "Modular arithmetic",
         "Chinese remainder theorem",
-        "Multiplicative order",
-        "Fermat / Euler / Wilson theorems"
+        "Fermat’s little theorem",
+        "Euler’s theorem",
+        "Wilson’s theorem"
       ],
       "statement": "Problem:\nFind the remainder when $10^{2^{0}} + 10^{2^{1}} + \\cdots + 10^{2^{2021}}$ is divided by $\\underbrace{44 \\cdots 44}_{44}$.",
       "interaction": {
@@ -101,11 +103,15 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Prime numbers",
-        "Factorization techniques",
-        "Fermat / Euler / Wilson theorems",
-        "Multiplicative order",
-        "Recurrence relations"
+        "Primes",
+        "Polynomials",
+        "Factorisation",
+        "Modular arithmetic",
+        "Fermat’s little theorem",
+        "Euler’s theorem",
+        "Wilson’s theorem",
+        "Sequences",
+        "Recurrence Relations"
       ],
       "statement": "Problem:\n\nThe tower function of twos, $T(n)$, is defined by $T(1)=2$ and $T(n+1)=2^{T(n)}$ for $n \\geq 1$. Prove that $T(n)-T(n-1)$ is divisible by $n!$ for $n \\geq 2$.",
       "interaction": {
@@ -127,9 +133,12 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "φ (Euler's totient)",
-        "Fermat / Euler / Wilson theorems",
-        "Multiplicative order"
+        "Special functions",
+        "Euler totient function",
+        "Modular arithmetic",
+        "Fermat’s little theorem",
+        "Euler’s theorem",
+        "Wilson’s theorem"
       ],
       "statement": "Problem:\nShow that $n$ divides $\\varphi\\left(a^{n}-1\\right)$ for any integers $a$ and $n$, where $\\varphi$ is Euler's totient function.",
       "interaction": {
@@ -151,9 +160,11 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Multiplicative order",
-        "Fermat / Euler / Wilson theorems",
-        "Prime numbers"
+        "Modular arithmetic",
+        "Fermat’s little theorem",
+        "Euler’s theorem",
+        "Wilson’s theorem",
+        "Primes"
       ],
       "statement": "Problem:\nFind the smallest prime $p > 100$ for which there exists an integer $a > 1$ such that $p$ divides $\\frac{a^{89} - 1}{a - 1}$.",
       "interaction": {
@@ -175,11 +186,12 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Prime numbers",
-        "Greatest common divisors (gcd)",
-        "Inverses mod n",
-        "Polynomials mod p",
-        "Multiplicative order"
+        "Primes",
+        "Divisibility",
+        "GCD/LCM",
+        "Modular arithmetic",
+        "Inverses",
+        "Integer polynomials"
       ],
       "statement": "Problem:\n\nDecide whether there exist positive integers $a, b, c$ such that $3(a b + b c + c a)$ divides $a^{2} + b^{2} + c^{2}$.",
       "interaction": {
@@ -201,12 +213,13 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Techniques: modulo, size analysis, order analysis, inequalities",
-        "Modular Arithmetic",
-        "Greatest common divisors (gcd)",
-        "Factorization techniques",
-        "Quadratic residues",
-        "Multiplicative order"
+        "Modular arithmetic",
+        "Bounding",
+        "Divisibility",
+        "GCD/LCM",
+        "Polynomials",
+        "Factorisation",
+        "Quadratic residues"
       ],
       "statement": "Problem:\nFind all nonnegative integer solutions $(a, b, c, d)$ to the equation\n$$\n2^{a} 3^{b}-5^{c} 7^{d}=1.\n$$",
       "interaction": {
@@ -228,8 +241,7 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Modular Arithmetic",
-        "Multiplicative order"
+        "Modular arithmetic"
       ],
       "statement": "Problem:\n\nWhat is the last digit of $17^{103} + 5$?",
       "interaction": {
@@ -251,9 +263,11 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Multiplicative order",
-        "Fermat / Euler / Wilson theorems",
-        "Prime numbers"
+        "Modular arithmetic",
+        "Fermat’s little theorem",
+        "Euler’s theorem",
+        "Wilson’s theorem",
+        "Primes"
       ],
       "statement": "Find all ordered triples of primes $(p, q, r)$ such that\n$$\np \\mid q^r + 1, \\quad q \\mid r^p + 1, \\quad r \\mid p^q + 1.\n$$",
       "interaction": {
@@ -275,9 +289,12 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Fermat / Euler / Wilson theorems",
-        "Multiplicative order",
-        "Recurrence relations"
+        "Modular arithmetic",
+        "Fermat’s little theorem",
+        "Euler’s theorem",
+        "Wilson’s theorem",
+        "Sequences",
+        "Recurrence Relations"
       ],
       "statement": "Problem:\n\nDefine the sequence of positive integers $a_{n}$ recursively by $a_{1}=7$ and $a_{n}=7^{a_{n-1}}$ for all $n \\geq 2$. Determine the last two digits of $a_{2007}$.",
       "interaction": {
@@ -299,11 +316,16 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Divisibility / Factorization",
-        "Fermat / Euler / Wilson theorems",
+        "Divisibility",
+        "Polynomials",
+        "Factorisation",
+        "Modular arithmetic",
+        "Fermat’s little theorem",
+        "Euler’s theorem",
+        "Wilson’s theorem",
         "Chinese remainder theorem",
-        "φ (Euler's totient)",
-        "Multiplicative order"
+        "Special functions",
+        "Euler totient function"
       ],
       "statement": "Determine whether or not there exist positive integers $a$ and $b$ such that $a$ does not divide $b^n - n$ for all positive integers $n$.",
       "interaction": {
@@ -325,8 +347,10 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Fermat / Euler / Wilson theorems",
-        "Multiplicative order"
+        "Modular arithmetic",
+        "Fermat’s little theorem",
+        "Euler’s theorem",
+        "Wilson’s theorem"
       ],
       "statement": "Consider the assertion that for each positive integer $n \\ge 2$, the remainder upon dividing $2^{2n}$ by $2^n - 1$ is a power of 4. Either prove the assertion or find (with proof) a counterexample.",
       "interaction": {
@@ -348,8 +372,10 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Fermat / Euler / Wilson theorems",
-        "Multiplicative order"
+        "Modular arithmetic",
+        "Fermat’s little theorem",
+        "Euler’s theorem",
+        "Wilson’s theorem"
       ],
       "statement": "Problem:\nDetermine the remainder when\n$$\n2^{\\frac{1 \\cdot 2}{2}} + 2^{\\frac{2 \\cdot 3}{2}} + \\cdots + 2^{\\frac{2011 \\cdot 2012}{2}}\n$$\nis divided by $7$.",
       "interaction": {
@@ -371,10 +397,12 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Multiplicative order",
-        "Roots of unity",
-        "φ (Euler's totient)",
-        "Factorization techniques"
+        "Modular arithmetic",
+        "Polynomials",
+        "Roots",
+        "Special functions",
+        "Euler totient function",
+        "Factorisation"
       ],
       "statement": "Find all pairs $(a, n)$ of positive integers with $n > 1$ such that for every prime $p$ dividing $a^n - 1$, there exists $0 < k < n$ such that $p$ divides $a^k - 1$.",
       "interaction": {
@@ -396,11 +424,13 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Greatest common divisors (gcd)",
-        "Fermat / Euler / Wilson theorems",
-        "Multiplicative order",
-        "Generating functions",
-        "Other"
+        "Divisibility",
+        "GCD/LCM",
+        "Modular arithmetic",
+        "Fermat’s little theorem",
+        "Euler’s theorem",
+        "Wilson’s theorem",
+        "Counting"
       ],
       "statement": "Problem:\nLet $N$ be a positive integer whose decimal representation contains $11235$ as a contiguous substring, and let $k$ be a positive integer such that $10^{k} > N$. Find the minimum possible value of\n$$\n\\frac{10^{k}-1}{\\operatorname{gcd}\\left(N, 10^{k}-1\\right)}\n$$",
       "interaction": {
@@ -422,9 +452,11 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Multiplicative order",
-        "Greatest common divisors (gcd)",
-        "Factorization techniques"
+        "Modular arithmetic",
+        "Divisibility",
+        "GCD/LCM",
+        "Polynomials",
+        "Factorisation"
       ],
       "statement": "Given positive integers $m$ and $n$, prove that there is a positive integer $c$ such that the numbers $cm$ and $cn$ have the same number of occurrences of each non-zero digit when written in base ten.",
       "interaction": {
@@ -446,9 +478,11 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Multiplicative order",
-        "Greatest common divisors (gcd)",
-        "Factorization techniques"
+        "Modular arithmetic",
+        "Divisibility",
+        "GCD/LCM",
+        "Polynomials",
+        "Factorisation"
       ],
       "statement": "Given positive integers $m$ and $n$, prove that there is a positive integer $c$ such that the numbers $cm$ and $cn$ have the same number of occurrences of each non-zero digit when written in base ten.",
       "interaction": {
@@ -470,9 +504,11 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Fermat / Euler / Wilson theorems",
-        "Multiplicative order",
-        "Prime numbers"
+        "Modular arithmetic",
+        "Fermat’s little theorem",
+        "Euler’s theorem",
+        "Wilson’s theorem",
+        "Primes"
       ],
       "statement": "Problem:\nFind all positive integers $n$ such that $n \\mid 2^{n}-1$.",
       "interaction": {
@@ -494,9 +530,10 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
+        "Modular arithmetic",
         "Chinese remainder theorem",
-        "Multiplicative order",
-        "Sums and products"
+        "Sequences",
+        "Summation Methods"
       ],
       "statement": "Problem:\nLet $N$ be the largest positive integer that can be expressed as a 2013-digit base $-4$ number. What is the remainder when $N$ is divided by $210$?",
       "interaction": {
@@ -518,10 +555,12 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Recurrence relations",
+        "Sequences",
+        "Recurrence Relations",
+        "Modular arithmetic",
         "Chinese remainder theorem",
-        "Multiplicative order",
-        "Factorization techniques"
+        "Polynomials",
+        "Factorisation"
       ],
       "statement": "Problem:\n\nLet a sequence $\\{a_{n}\\}_{n=0}^{\\infty}$ be defined by $a_{0}=\\sqrt{2}$, $a_{1}=2$, and $a_{n+1}=a_{n} a_{n-1}^{2}$ for $n \\geq 1$. The sequence of remainders when $a_{0}, a_{1}, a_{2}, \\cdots$ are divided by $2014$ is eventually periodic with some minimal period $p$ (meaning that $a_{m}=a_{m+p}$ for all sufficiently large integers $m$, and $p$ is the smallest such positive integer). Find $p$.",
       "interaction": {
@@ -543,9 +582,11 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Multiplicative order",
-        "Modular Arithmetic",
-        "Recursion, bijection"
+        "Modular arithmetic",
+        "Sequences",
+        "Recurrence Relations",
+        "Counting",
+        "Bijections"
       ],
       "statement": "Problem:\n\nCompute the number of ordered quintuples of nonnegative integers $\\left(a_{1}, a_{2}, a_{3}, a_{4}, a_{5}\\right)$ such that $0 \\leq a_{1}, a_{2}, a_{3}, a_{4}, a_{5} \\leq 7$ and $5$ divides $2^{a_{1}}+2^{a_{2}}+2^{a_{3}}+2^{a_{4}}+2^{a_{5}}$.",
       "interaction": {
@@ -567,8 +608,9 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Multiplicative order",
-        "Factorization techniques"
+        "Modular arithmetic",
+        "Polynomials",
+        "Factorisation"
       ],
       "statement": "Problem:\n\nDefine a power cycle to be a set $S$ consisting of the nonnegative integer powers of an integer $a$, i.e. $S = \\{1, a, a^{2}, \\ldots\\}$ for some integer $a$. What is the minimum number of power cycles required such that given any odd integer $n$, there exists some integer $k$ in one of the power cycles such that $n \\equiv k \\pmod{1024}$?",
       "interaction": {
@@ -590,10 +632,13 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Fermat / Euler / Wilson theorems",
-        "Multiplicative order",
+        "Modular arithmetic",
+        "Fermat’s little theorem",
+        "Euler’s theorem",
+        "Wilson’s theorem",
         "Chinese remainder theorem",
-        "Greatest common divisors (gcd)"
+        "Divisibility",
+        "GCD/LCM"
       ],
       "statement": "Problem:\n\nDetermine the number of integers $2 \\leq n \\leq 2016$ such that $n^{n}-1$ is divisible by $2,3,5,7$.",
       "interaction": {

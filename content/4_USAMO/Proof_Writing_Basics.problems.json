@@ -8,10 +8,7 @@
       "source": "USAMO",
       "difficulty": "Very Hard",
       "isStarred": true,
-      "tags": [
-        "Proof",
-        "Algebra"
-      ],
+      "tags": [],
       "statement": "This is a 2011 USAMO problem focusing on proof writing and algebra. See the full problem statement on [AoPS](https://artofproblemsolving.com/wiki/index.php/2011_USAMO_Problems/Problem_1).",
       "solutionMetadata": {
         "kind": "none"
@@ -24,10 +21,7 @@
       "source": "USAMO",
       "difficulty": "Very Hard",
       "isStarred": false,
-      "tags": [
-        "Proof",
-        "Number Theory"
-      ],
+      "tags": [],
       "statement": "This is a 2012 USAMO problem focusing on proof writing and number theory. See the full problem statement on [AoPS](https://artofproblemsolving.com/wiki/index.php/2012_USAMO_Problems/Problem_1).",
       "solutionMetadata": {
         "kind": "none"
@@ -41,8 +35,10 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Logic",
-        "Coloring schemes, extremal arguments"
+        "Global techniques",
+        "Colourings",
+        "Local techniques",
+        "Extremal principle"
       ],
       "statement": "Problem:\n\nAt a party with 100 people, everyone is either a knight, who always tells the truth, or a knave, who always lies. Each person says they shook hands with a different number of knights at the party, from 0 to 99. Each pair of people shook hands at most once, and everyone knows whether each other person is a knight or knave. Determine how many knights were at the party.",
       "interaction": {
@@ -63,9 +59,7 @@
       "source": "Berkeley Math Circle: Monthly Contest 2",
       "difficulty": "Hard",
       "isStarred": false,
-      "tags": [
-        "Logic"
-      ],
+      "tags": [],
       "statement": "Problem:\n\nEach of Alice, Bob, and Carol is either a consistent truth-teller or a consistent liar. Alice states: \"At least one of Bob or Carol is a truth-teller.\" Bob states: \"Alice and Carol are both truth-tellers.\" Carol states: \"If Alice is a truth-teller, so too is Bob.\" Must they all be truth-tellers?",
       "interaction": {
         "type": "none"
@@ -86,7 +80,7 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Logic",
+        "Processes",
         "Algorithms"
       ],
       "statement": "Problem:\n\nA man has three pets: a mouse, a cat, and a dog. If the man leaves the cat and the dog alone, then the dog would kill the cat. If the man leaves the cat and the mouse alone, the cat would eat the mouse. One day the man decided to take his animals to the other side of the river. However, he has a small boat in which he can fit only one of the animals at a time. Show that it is possible for the man to take all of his animals to the other side of the river safely.",
@@ -108,9 +102,7 @@
       "source": "Berkeley Math Circle",
       "difficulty": "Hard",
       "isStarred": false,
-      "tags": [
-        "Logic"
-      ],
+      "tags": [],
       "statement": "Problem:\nCheryl chooses a word in this problem and tells its first letter to Aerith and its last letter to Bob. The following conversation ensues over a series of emails:\nAerith: \"I don't know her word, do you?\"\nBob: \"No, in fact, I don't know if we can ever figure out what her word is without having more information.\"\nAerith: \"Then I do know what it is!\"\nBob: \"Now I also do.\"\nWhat is Cheryl's word?",
       "interaction": {
         "type": "none"
@@ -131,8 +123,10 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Logic",
-        "Induction / smoothing"
+        "Local techniques",
+        "Induction",
+        "Inequality",
+        "Smoothing"
       ],
       "statement": "Problem:\n\nThere are 30 members of the math faculty at UC Berkeley. The evil Gastropod places a red or green stamp on each member's forehead, then places them all in separate rooms. Each day, the Gastropod convenes all the faculty in one room and asks any member who has conclusively determined that his/her stamp is red to raise his/her hand. No other communication between them is allowed. As it turns out, everyone has a red stamp (but since each can only see the others' stamps, none of them realize this at first). The Gastropod remarks on the first day: \"At least one of you has a red stamp.\" Given that all Berkeley faculty members are perfect reasoners, and each knows all the others are perfect reasoners, prove that everyone will eventually determine that his/her stamp is red.",
       "interaction": {
@@ -154,8 +148,8 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Pigeonhole principle",
-        "Logic"
+        "Local techniques",
+        "Pigeonhole Principle"
       ],
       "statement": "Problem:\n\nLet $f, g$ be two functions from the set $\\mathbf{R}$ of real numbers to itself, such that $f(x)<g(x)$ for all $x \\in \\mathbf{R}$. Prove that there exists an infinite subset $S \\subseteq \\mathbf{R}$ such that $f(x)<g(y)$ for all $x, y \\in S$.",
       "interaction": {
@@ -177,8 +171,10 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Coloring schemes, extremal arguments",
-        "Logic"
+        "Global techniques",
+        "Colourings",
+        "Local techniques",
+        "Extremal principle"
       ],
       "statement": "Problem:\n\nThe numbers $112$, $121$, $123$, $153$, $243$, $313$, and $322$ are among the rows, columns, and diagonals of a $3 \\times 3$ square grid of digits (rows and diagonals read left-to-right, and columns read top-to-bottom). What 3-digit number completes the list?",
       "interaction": {
@@ -200,8 +196,10 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Coloring schemes, extremal arguments",
-        "Logic"
+        "Global techniques",
+        "Colourings",
+        "Local techniques",
+        "Extremal principle"
       ],
       "statement": "Problem:\n\nThe lottery cards of a certain lottery contain all nine-digit numbers that can be formed with the digits $1$, $2$ and $3$. There is exactly one number on each lottery card. There are only red, yellow and blue lottery cards. Two lottery numbers that differ from each other in all nine digits always appear on cards of different color. Someone draws a red card and a yellow card. The red card has the number $122222222$ and the yellow card has the number $222222222$. The first prize goes to the lottery card with the number $123123123$. What color(s) can it possibly have? Prove your answer.",
       "interaction": {
@@ -222,9 +220,7 @@
       "source": "2nd Annual Harvard-MIT November Tournament",
       "difficulty": "Hard",
       "isStarred": false,
-      "tags": [
-        "Logic"
-      ],
+      "tags": [],
       "statement": "Problem:\n\nThere are five guys named Alan, Bob, Casey, Dan, and Eric. Each one either always tells the truth or always lies. You overhear the following discussion between them:\n\n```\nAlan: \"All of us are truth-tellers.\"\nBob: \"No, only Alan and I are truth-tellers.\"\nCasey: \"You are both liars.\"\nDan: \"If Casey is a truth-teller, then Eric is too.\"\nEric: \"An odd number of us are liars.\"\n```\nWho are the liars?",
       "interaction": {
         "type": "none"
@@ -245,8 +241,10 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Coloring schemes, extremal arguments",
-        "Logic"
+        "Global techniques",
+        "Colourings",
+        "Local techniques",
+        "Extremal principle"
       ],
       "statement": "Problem:\n\nPurineqa is making a pizza for Arno. There are five toppings that she can put on the pizza. However, Arno is very picky and only likes some subset of the five toppings. Purineqa makes five pizzas, each with some subset of the five toppings. For each pizza, Arno states (with either a \"yes\" or a \"no\") if the pizza has any toppings that he does not like. Purineqa chooses these pizzas such that no matter which toppings Arno likes, she has enough information to make him a sixth pizza with all the toppings he likes and no others. What are all possible combinations of the five initial pizzas for this to be the case?",
       "interaction": {
@@ -268,8 +266,10 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Logic",
-        "Coloring schemes, extremal arguments"
+        "Global techniques",
+        "Colourings",
+        "Local techniques",
+        "Extremal principle"
       ],
       "statement": "Problem:\n\nPurineqa is making a pizza for Arno. There are five toppings that she can put on the pizza. However, Arno is very picky and only likes some subset of the five toppings. Purineqa makes five pizzas, each with some subset of the five toppings. For each pizza, Arno states (with either a \"yes\" or a \"no\") if the pizza has any toppings that he does not like. Purineqa chooses these pizzas such that no matter which toppings Arno likes, she has enough information to make him a sixth pizza with all the toppings he likes and no others. What are all possible combinations of the five initial pizzas for this to be the case?",
       "interaction": {
@@ -290,9 +290,7 @@
       "source": "HMIC",
       "difficulty": "Hard",
       "isStarred": false,
-      "tags": [
-        "Logic"
-      ],
+      "tags": [],
       "statement": "Problem:\n\nA subset $U \\subset \\mathbb{R}$ is open if for any $x \\in U$, there exist real numbers $a, b$ such that $x \\in (a, b) \\subset U$. Suppose $S \\subset \\mathbb{R}$ has the property that any open set intersecting $(0,1)$ also intersects $S$. Let $T$ be a countable collection of open sets containing $S$. Prove that the intersection of all of the sets of $T$ is not a countable subset of $\\mathbb{R}$.\n\n(A set $\\Gamma$ is countable if there exists a bijective function $f: \\Gamma \\rightarrow \\mathbb{Z}$.)",
       "interaction": {
         "type": "none"
@@ -313,8 +311,8 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Enumeration with symmetry",
-        "Logic"
+        "Counting",
+        "Symmetry"
       ],
       "statement": "Problem:\n\nIt is known that exactly one of the three (distinguishable) musketeers stole the truffles. Each musketeer makes one statement, in which he either claims that one of the three is guilty, or claims that one of the three is innocent. It is possible for two or more of the musketeers to make the same statement. After hearing their claims, and knowing that exactly one musketeer lied, the inspector is able to deduce who stole the truffles. How many ordered triplets of statements could have been made?",
       "interaction": {
@@ -336,8 +334,10 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Coloring schemes, extremal arguments",
-        "Logic"
+        "Global techniques",
+        "Colourings",
+        "Local techniques",
+        "Extremal principle"
       ],
       "statement": "Problem:\n\nConsider a $9 \\times 9$ grid of squares. Haruki fills each square in this grid with an integer between $1$ and $9$, inclusive. The grid is called a super-sudoku if each of the following three conditions hold:\n- Each column in the grid contains each of the numbers $1,2,3,4,5,6,7,8,9$ exactly once.\n- Each row in the grid contains each of the numbers $1,2,3,4,5,6,7,8,9$ exactly once.\n- Each $3 \\times 3$ subsquare in the grid contains each of the numbers $1,2,3,4,5,6,7,8,9$ exactly once.\n\nHow many possible super-sudoku grids are there?",
       "interaction": {

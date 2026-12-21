@@ -9,7 +9,7 @@
       "difficulty": "Normal",
       "isStarred": false,
       "tags": [
-        "FE"
+        "Functional Equations"
       ],
       "statement": "Does there exist a function $f:\\mathbb{R}\to \\mathbb{R}$ such that $$f(x^2+f(y))=f(x)^2-y$$ for all $x, y\\in \\mathbb{R}$?",
       "solutionMetadata": {
@@ -24,7 +24,7 @@
       "difficulty": "hard",
       "isStarred": false,
       "tags": [
-        "FE"
+        "Functional Equations"
       ],
       "statement": "Find all functions $f: \\mathbb{R} \\to \\mathbb{R}$ such that $f(f(x+y) - f(x)) + f(x)f(y) = f(x^2) - f(x+y),$ for all real numbers $x, y$.",
       "solutionMetadata": {
@@ -39,7 +39,7 @@
       "difficulty": "hard",
       "isStarred": false,
       "tags": [
-        "FE"
+        "Functional Equations"
       ],
       "statement": "Determine all functions $f:\\mathbb{Z}\\rightarrow\\mathbb{Z}$ with the property that $$f(x-f(y))=f(f(x))-f(y)-1$$ holds for all $x,y\\in\\mathbb{Z}$.",
       "solutionMetadata": {
@@ -55,7 +55,10 @@
       "isStarred": false,
       "tags": [
         "Functional Equations",
-        "Induction / smoothing"
+        "Local techniques",
+        "Induction",
+        "Inequality",
+        "Smoothing"
       ],
       "statement": "Problem:\nFind all functions $f: \\mathbb{R} \\rightarrow \\mathbb{R}$ satisfying $f(x)+f(y) \\neq 0$ and\n$$\n\\frac{f(x)-f(x-y)}{f(x)+f(x+y)}+\\frac{f(x)-f(x+y)}{f(x)+f(x-y)}=0\n$$\nfor all $x, y \\in \\mathbb{R}$.",
       "interaction": {
@@ -77,7 +80,6 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Simple Equations",
         "Functional Equations"
       ],
       "statement": "Problem:\nFind the value of the infinite continued fraction\n$$\n1 + \\frac{1}{2 + \\frac{1}{2 + \\frac{1}{2 + \\frac{1}{\\ldots}}}}\n$$",
@@ -101,7 +103,7 @@
       "isStarred": false,
       "tags": [
         "Functional Equations",
-        "Quadratic functions"
+        "Polynomials"
       ],
       "statement": "Problem:\nFind all functions $f: \\mathbb{R} \\rightarrow \\mathbb{R}$ which satisfy\n$$\nf(x+y)=f(x-y)+4 x y\n$$\nfor all real numbers $x$ and $y$.",
       "interaction": {
@@ -123,7 +125,7 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Polynomial operations",
+        "Polynomials",
         "Functional Equations"
       ],
       "statement": "Problem:\nFind all polynomials $f$ that satisfy the equation\n$$\n\\frac{f(9 x)}{f(3 x)} = \\frac{243 x - 729}{x - 81}\n$$\nfor infinitely many values of $x$.",
@@ -146,8 +148,7 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Functional Equations",
-        "Existential quantifiers"
+        "Functional Equations"
       ],
       "statement": "Problem:\nLet $\\ominus$ be an operation on the set of real numbers such that\n$$\n(x \\ominus y)+(y \\ominus z)+(z \\ominus x)=0\n$$\nfor all real $x$, $y$, and $z$. Prove that there is a function $f: \\mathbb{R} \\rightarrow \\mathbb{R}$ such that\n$$\nx \\ominus y=f(x)-f(y)\n$$\nfor all real $x$ and $y$.",
       "interaction": {
@@ -170,7 +171,8 @@
       "isStarred": false,
       "tags": [
         "Functional Equations",
-        "Recurrence relations"
+        "Sequences",
+        "Recurrence Relations"
       ],
       "statement": "Problem:\nDefine a function $f$ on the real numbers by\n$$\nf(x)= \\begin{cases}2 x & \\text{ if } x<1 / 2 \\\\ 2 x-1 & \\text{ if } x \\geq 1 / 2\\end{cases}\n$$\nDetermine all values $x$ satisfying $f(f(f(f(f(x)))))=x$.",
       "interaction": {
@@ -215,8 +217,11 @@
       "isStarred": false,
       "tags": [
         "Functional Equations",
-        "Injectivity / surjectivity",
-        "Induction / smoothing"
+        "Injectivity/Surjectivity",
+        "Local techniques",
+        "Induction",
+        "Inequality",
+        "Smoothing"
       ],
       "statement": "Problem:\n\nFind all functions $f: \\mathbb{Z} \\rightarrow \\mathbb{Z}$ such that $f(f(x)+y+1)=x+f(y)+1$ for every two integers $x$ and $y$.",
       "interaction": {
@@ -240,7 +245,8 @@
       "tags": [
         "Functional Equations",
         "Polynomials",
-        "Recurrence relations"
+        "Sequences",
+        "Recurrence Relations"
       ],
       "statement": "Problem:\nFind all functions $f: \\mathbb{Q} \\rightarrow \\mathbb{R}$ from rational to real numbers such that for all rational $p, q$,\n$$\nf(p+2q) - f(p-2q) = 2(f(p+q) - f(p-q)).\n$$",
       "interaction": {
@@ -263,7 +269,10 @@
       "isStarred": false,
       "tags": [
         "Functional Equations",
-        "Induction / smoothing"
+        "Local techniques",
+        "Induction",
+        "Inequality",
+        "Smoothing"
       ],
       "statement": "Problem:\nFind all functions $f: \\mathbb{R} \\rightarrow \\mathbb{R}$ such that\n$$\nf(x y+z)=f(x) f(y)+f(z)\n$$\nfor all real numbers $x$, $y$, and $z$.",
       "interaction": {
@@ -286,7 +295,8 @@
       "isStarred": false,
       "tags": [
         "Functional Equations",
-        "Recurrence relations"
+        "Sequences",
+        "Recurrence Relations"
       ],
       "statement": "Problem:\nLet $f: \\mathbb{Z} \\rightarrow \\mathbb{Z}$ be a function such that $f(0)=2$ and for all integers $x$,\n$$\nf(x+1)+f(x-1)=f(x) f(1) .\n$$\nProve that for all integers $x$ and $y$,\n$$\nf(x+y)+f(x-y)=f(x) f(y) .\n$$",
       "interaction": {
@@ -441,7 +451,7 @@
       "isStarred": false,
       "tags": [
         "Functional Equations",
-        "Linear and quadratic inequalities"
+        "Inequality"
       ],
       "statement": "Problem:\n\nFor $x$ a real number, let $f(x)=0$ if $x<1$ and $f(x)=2x-2$ if $x \\geq 1$. How many solutions are there to the equation\n$$\nf(f(f(f(x))))=x ?\n$$",
       "interaction": {
@@ -463,8 +473,7 @@
       "difficulty": "Hard",
       "isStarred": false,
       "tags": [
-        "Functional Equations",
-        "Simple Equations"
+        "Functional Equations"
       ],
       "statement": "Problem:\nSuppose $f$ is a function that assigns to each real number $x$ a value $f(x)$, and suppose the equation\n$$\nf\\left(x_{1}+x_{2}+x_{3}+x_{4}+x_{5}\\right)=f\\left(x_{1}\\right)+f\\left(x_{2}\\right)+f\\left(x_{3}\\right)+f\\left(x_{4}\\right)+f\\left(x_{5}\\right)-8\n$$\nholds for all real numbers $x_{1}, x_{2}, x_{3}, x_{4}, x_{5}$. What is $f(0)$ ?",
       "interaction": {
