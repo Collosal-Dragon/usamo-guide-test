@@ -1,4 +1,7 @@
 import React from 'react';
+// Same bundled file the stylesheet uses, so the preload matches it (and
+// carries the site's path prefix on GitHub Pages).
+import phantomSansRegular from '../static/Font/PhantomSans0.8-Regular.ttf';
 
 export default function HTML(props) {
   return (
@@ -12,7 +15,7 @@ export default function HTML(props) {
         />
         <link
           rel="preload"
-          href="/Font/PhantomSans0.8-Regular.ttf"
+          href={phantomSansRegular}
           as="font"
           type="font/ttf"
           crossOrigin="anonymous"

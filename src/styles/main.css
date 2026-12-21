@@ -4,7 +4,7 @@
   font-style: normal;
   font-weight: 100;
   font-display: swap;
-  src: url('/Font/PhantomSans0.8-Thin.ttf') format('truetype');
+  src: url('../../static/Font/PhantomSans0.8-Thin.ttf') format('truetype');
 }
 
 @font-face {
@@ -12,7 +12,7 @@
   font-style: normal;
   font-weight: 300;
   font-display: swap;
-  src: url('/Font/PhantomSans0.8-Light.ttf') format('truetype');
+  src: url('../../static/Font/PhantomSans0.8-Light.ttf') format('truetype');
 }
 
 @font-face {
@@ -20,7 +20,7 @@
   font-style: normal;
   font-weight: 350;
   font-display: swap;
-  src: url('/Font/PhantomSans0.8-Book.ttf') format('truetype');
+  src: url('../../static/Font/PhantomSans0.8-Book.ttf') format('truetype');
 }
 
 @font-face {
@@ -28,7 +28,7 @@
   font-style: italic;
   font-weight: 350;
   font-display: swap;
-  src: url('/Font/PhantomSans0.8-BookItalic.ttf') format('truetype');
+  src: url('../../static/Font/PhantomSans0.8-BookItalic.ttf') format('truetype');
 }
 
 @font-face {
@@ -36,7 +36,7 @@
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url('/Font/PhantomSans0.8-Regular.ttf') format('truetype');
+  src: url('../../static/Font/PhantomSans0.8-Regular.ttf') format('truetype');
 }
 
 @font-face {
@@ -44,7 +44,7 @@
   font-style: italic;
   font-weight: 400;
   font-display: swap;
-  src: url('/Font/PhantomSans0.8-Italic.ttf') format('truetype');
+  src: url('../../static/Font/PhantomSans0.8-Italic.ttf') format('truetype');
 }
 
 @font-face {
@@ -52,7 +52,7 @@
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url('/Font/PhantomSans0.8-Medium.ttf') format('truetype');
+  src: url('../../static/Font/PhantomSans0.8-Medium.ttf') format('truetype');
 }
 
 @font-face {
@@ -60,7 +60,7 @@
   font-style: italic;
   font-weight: 500;
   font-display: swap;
-  src: url('/Font/PhantomSans0.8-MedItalic.ttf') format('truetype');
+  src: url('../../static/Font/PhantomSans0.8-MedItalic.ttf') format('truetype');
 }
 
 @font-face {
@@ -68,7 +68,7 @@
   font-style: normal;
   font-weight: 600;
   font-display: swap;
-  src: url('/Font/PhantomSans0.8-Semibold.ttf') format('truetype');
+  src: url('../../static/Font/PhantomSans0.8-Semibold.ttf') format('truetype');
 }
 
 @font-face {
@@ -76,7 +76,7 @@
   font-style: italic;
   font-weight: 600;
   font-display: swap;
-  src: url('/Font/PhantomSans0.8-SemboldItalic.ttf') format('truetype');
+  src: url('../../static/Font/PhantomSans0.8-SemboldItalic.ttf') format('truetype');
 }
 
 @font-face {
@@ -84,7 +84,7 @@
   font-style: normal;
   font-weight: 700;
   font-display: swap;
-  src: url('/Font/PhantomSans0.8-Bold.ttf') format('truetype');
+  src: url('../../static/Font/PhantomSans0.8-Bold.ttf') format('truetype');
 }
 
 @font-face {
@@ -92,7 +92,7 @@
   font-style: italic;
   font-weight: 700;
   font-display: swap;
-  src: url('/Font/PhantomSans0.8-BoldItalic.ttf') format('truetype');
+  src: url('../../static/Font/PhantomSans0.8-BoldItalic.ttf') format('truetype');
 }
 
 @import 'tailwindcss';
