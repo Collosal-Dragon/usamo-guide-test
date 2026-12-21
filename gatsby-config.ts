@@ -140,6 +140,9 @@ const plugins = [
 ];
 
 module.exports = {
+  // GitHub Pages serves the site under /usamo-guide-test/. Only used when
+  // building with `--prefix-paths` (see .github/workflows/deploy-pages.yml).
+  pathPrefix: '/usamo-guide-test',
   flags,
   siteMetadata,
   plugins,

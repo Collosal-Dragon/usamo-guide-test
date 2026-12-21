@@ -3,6 +3,10 @@ import fs from 'fs';
 import path from 'path';
 import * as freshOrdering from './content/ordering';
 import { typeDefs } from './graphql-types';
+import {
+  MINT_TOPICS,
+  mintPagePath,
+} from './src/components/MarkdownLayout/SidebarNav/mintSubtopics';
 import { createXdmNode } from './src/gatsby/create-xdm-node';
 import {
   getProblemInfo,
@@ -20,7 +24,7 @@ const SECTION_FROM_CONTENT_DIR = {
   '4_USAMO': 'usamo',
 } as const;
 
-const READ_ONLY_EXTRA_PROBLEMS = "false"
+const READ_ONLY_EXTRA_PROBLEMS = 'false';
 
 type SectionID = keyof typeof freshOrdering.SECTION_LABELS;
 
@@ -666,6 +670,22 @@ exports.createPages = async ({ graphql, actions, reporter }) => {
     });
   });
   // End Generate Syllabus Pages //
+
+  // One page per MINT subtopic: the Olympiad sidebar links here for
+  // subtopics that have no lesson. Each is a real page so static hosts
+  // (GitHub Pages) serve it directly.
+  const mintSubtopicTemplate = path.resolve(
+    './src/templates/mintSubtopicTemplate.tsx'
+  );
+  MINT_TOPICS.forEach(topic => {
+    topic.subtopics.forEach(subtopic => {
+      createPage({
+        path: mintPagePath(topic.name, subtopic),
+        component: mintSubtopicTemplate,
+        context: { mainTopic: topic.name, subtopic },
+      });
+    });
+  });
 };
 
 exports.createSchemaCustomization = ({ actions }) => {

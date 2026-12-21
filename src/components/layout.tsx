@@ -1,3 +1,4 @@
+import { withPrefix } from 'gatsby';
 import * as React from 'react';
 import { BlindModeProvider } from '../context/BlindModeContext';
 import { useAnalyticsEffect } from '../hooks/useAnalyticsEffect';
@@ -25,8 +26,10 @@ const Layout = ({
         <PageLoadingOverlay containerRef={pageContentRef} />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 z-0 bg-repeat bg-center opacity-5"
-          style={{ backgroundImage: "url(/images/math-doodles.png)" }}
+          className="pointer-events-none absolute inset-0 z-0 bg-center bg-repeat opacity-5"
+          style={{
+            backgroundImage: `url(${withPrefix('/images/math-doodles.png')})`,
+          }}
         />
         <div ref={pageContentRef} className="relative z-10">
           {children}

@@ -1,31 +1,25 @@
 import { graphql, HeadFC, PageProps, useStaticQuery } from 'gatsby';
 import * as React from 'react';
 import { useState } from 'react';
-import Layout from '../../../components/layout';
-import MintEmbed from '../../../components/markdown/MintEmbed';
-import DesktopSidebar from '../../../components/MarkdownLayout/DesktopSidebar';
-import MobileSideNav from '../../../components/MarkdownLayout/MobileSideNav';
+import Layout from '../components/layout';
+import MintEmbed from '../components/markdown/MintEmbed';
+import DesktopSidebar from '../components/MarkdownLayout/DesktopSidebar';
+import MobileSideNav from '../components/MarkdownLayout/MobileSideNav';
 import {
-  findMintSubtopic,
   MINT_HOME,
-  MINT_PAGE_PREFIX,
   MINT_SECTION,
   mintAuthor,
   mintPagePath,
   mintSubtopicUrl,
-} from '../../../components/MarkdownLayout/SidebarNav/mintSubtopics';
-import MarkdownLayoutContext from '../../../context/MarkdownLayoutContext';
+} from '../components/MarkdownLayout/SidebarNav/mintSubtopics';
+import MarkdownLayoutContext from '../context/MarkdownLayoutContext';
 import {
   MarkdownLayoutSidebarModuleLinkInfo,
   ModuleInfo,
-} from '../../../models/module';
+} from '../models/module';
 
-/** Main topic and subtopic named by a path like /usamo/mint/algebra/sequences/. */
-function subtopicFromPath(pathname: string) {
-  const rest = pathname.slice(MINT_PAGE_PREFIX.length).split('/');
-  const [mainTopicSlug = '', subtopicSlug = ''] = rest.filter(Boolean);
-  return findMintSubtopic(mainTopicSlug, subtopicSlug);
-}
+/** The subtopic a page shows, given by gatsby-node when it creates the page. */
+type MintPageContext = { mainTopic: string; subtopic: string };
 
 /** Every lesson, as the sidebar lists them (same data the lesson pages use). */
 function useSidebarLinks(): MarkdownLayoutSidebarModuleLinkInfo[] {
@@ -64,12 +58,17 @@ function useSidebarLinks(): MarkdownLayoutSidebarModuleLinkInfo[] {
 }
 
 /**
- * A blank page for one MINT subtopic: the site's Olympiad sidebar, and in the
+ * Template for the page of one MINT subtopic (one page per subtopic is made
+ * in gatsby-node.ts at /usamo/mint/<topic>/<subtopic>/): the site's Olympiad sidebar, and in the
  * main area only the MINT box (the same box each lesson shows above its
  * problems). The sidebar links here for subtopics that have no lesson.
  */
-export default function MintSubtopicPage({ location }: PageProps) {
-  const found = subtopicFromPath(location.pathname);
+export default function MintSubtopicPage({
+  pageContext,
+}: PageProps<object, MintPageContext>) {
+  const found: MintPageContext | null = pageContext?.subtopic
+    ? pageContext
+    : null;
   const url = found
     ? mintSubtopicUrl(found.mainTopic, found.subtopic)
     : MINT_HOME;
@@ -172,7 +171,8 @@ export default function MintSubtopicPage({ location }: PageProps) {
   );
 }
 
-export const Head: HeadFC = ({ location }) => {
-  const found = subtopicFromPath(location.pathname);
-  return <title>{found ? `${found.subtopic} · MINT` : 'MINT'}</title>;
-};
+export const Head: HeadFC<object, MintPageContext> = ({ pageContext }) => (
+  <title>
+    {pageContext?.subtopic ? `${pageContext.subtopic} · MINT` : 'MINT'}
+  </title>
+);

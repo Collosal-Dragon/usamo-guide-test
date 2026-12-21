@@ -6,7 +6,7 @@ import MODULE_ORDERING, { SectionID } from '../../../../content/ordering';
  * The Olympiad sidebar shows every subtopic here under its main topic. A
  * subtopic links to its lesson when `content/ordering.ts` has a chapter with
  * the same `group` and `name`; otherwise it opens the site's blank page that
- * shows only that subtopic on MINT (src/pages/usamo/mint/[...].tsx).
+ * shows only that subtopic on MINT (src/templates/mintSubtopicTemplate.tsx).
  */
 export const MINT_HOME = 'https://math-intuitions.org/';
 
@@ -131,16 +131,6 @@ export const MINT_PAGE_PREFIX = '/usamo/mint';
 /** Site path of the blank page showing a subtopic's MINT page. */
 export function mintPagePath(mainTopic: string, subtopic: string): string {
   return `${MINT_PAGE_PREFIX}/${mintSlug(mainTopic)}/${mintSlug(subtopic)}/`;
-}
-
-/** Reverse of mintPagePath: the main topic and subtopic named by its slugs. */
-export function findMintSubtopic(
-  mainTopicSlug: string,
-  subtopicSlug: string
-): { mainTopic: string; subtopic: string } | null {
-  const topic = MINT_TOPICS.find(t => mintSlug(t.name) === mainTopicSlug);
-  const subtopic = topic?.subtopics.find(s => mintSlug(s) === subtopicSlug);
-  return topic && subtopic ? { mainTopic: topic.name, subtopic } : null;
 }
 
 /**

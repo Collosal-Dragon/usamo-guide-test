@@ -1,6 +1,7 @@
+import { withPrefix } from 'gatsby';
 import * as React from 'react';
 
-const logoSrc = '/images/Test_logo.png';
+const logoSrc = withPrefix('/images/Test_logo.png');
 
 export default function Logo({
   tone = 'default',

@@ -1,7 +1,8 @@
 import classNames from 'classnames';
+import { withPrefix } from 'gatsby';
 import * as React from 'react';
 
-const logoSrc = '/images/cropped_circle_image.png';
+const logoSrc = withPrefix('/images/cropped_circle_image.png');
 
 export default function LogoSquare({
   className,

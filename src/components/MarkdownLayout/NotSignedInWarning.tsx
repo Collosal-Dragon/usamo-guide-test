@@ -1,3 +1,4 @@
+import { withPrefix } from 'gatsby';
 import * as React from 'react';
 import { useSignIn } from '../../context/SignInContext';
 
@@ -50,7 +51,7 @@ export default function NotSignedInWarning() {
               </div>
             </div>
             <img
-              src="/images/cryingmascot.png"
+              src={withPrefix('/images/cryingmascot.png')}
               alt="Crying mascot"
               className="h-20 w-auto shrink-0 object-contain sm:h-24"
               style={{ backgroundColor: 'transparent' }}

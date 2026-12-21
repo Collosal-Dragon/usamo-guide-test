@@ -1,0 +1,64 @@
+name: Deploy to GitHub Pages
+
+# Builds the Gatsby site and publishes it to
+# https://collosal-dragon.github.io/usamo-guide-test/ on every push to main.
+# Repository Settings -> Pages -> Source must be set to "GitHub Actions".
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Only one deploy at a time; a newer push replaces a queued one.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Use Node.js 20.20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20.20.x
+          cache: npm
+
+      - run: npm ci
+
+      - name: Restore Gatsby cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            .cache
+            public
+          key: gatsby-${{ runner.os }}-${{ github.sha }}
+          restore-keys: gatsby-${{ runner.os }}-
+
+      - name: Build
+        run: npm run build -- --prefix-paths
+        env:
+          NODE_OPTIONS: --max-old-space-size=6144
+          SITE_URL: https://collosal-dragon.github.io
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
