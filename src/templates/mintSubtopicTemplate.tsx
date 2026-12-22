@@ -1,10 +1,14 @@
 import { graphql, HeadFC, PageProps, useStaticQuery } from 'gatsby';
 import * as React from 'react';
-import { useState } from 'react';
+import { useContext, useState } from 'react';
+import { ClientOnly } from '../components/ClientOnly';
 import Layout from '../components/layout';
 import MintEmbed from '../components/markdown/MintEmbed';
 import DesktopSidebar from '../components/MarkdownLayout/DesktopSidebar';
+import MarkCompleteButton from '../components/MarkdownLayout/MarkCompleteButton';
+import MobileAppBar from '../components/MarkdownLayout/MobileAppBar';
 import MobileSideNav from '../components/MarkdownLayout/MobileSideNav';
+import NavBar from '../components/MarkdownLayout/NavBar';
 import {
   MINT_HOME,
   MINT_SECTION,
@@ -12,10 +16,16 @@ import {
   mintPagePath,
   mintSubtopicUrl,
 } from '../components/MarkdownLayout/SidebarNav/mintSubtopics';
+import ConfettiContext, { ConfettiProvider } from '../context/ConfettiContext';
 import MarkdownLayoutContext from '../context/MarkdownLayoutContext';
+import {
+  useSetProgressOnModule,
+  useUserProgressOnModules,
+} from '../context/UserDataContext/properties/userProgress';
 import {
   MarkdownLayoutSidebarModuleLinkInfo,
   ModuleInfo,
+  ModuleProgress,
 } from '../models/module';
 
 /** The subtopic a page shows, given by gatsby-node when it creates the page. */
@@ -59,11 +69,22 @@ function useSidebarLinks(): MarkdownLayoutSidebarModuleLinkInfo[] {
 
 /**
  * Template for the page of one MINT subtopic (one page per subtopic is made
- * in gatsby-node.ts at /usamo/mint/<topic>/<subtopic>/): the site's Olympiad sidebar, and in the
- * main area only the MINT box (the same box each lesson shows above its
- * problems). The sidebar links here for subtopics that have no lesson.
+ * in gatsby-node.ts at /usamo/mint/<topic>/<subtopic>/): the site's Olympiad
+ * sidebar, and in the main area the lesson pages' top bar, title, author and
+ * progress button, then the MINT box (the same box each lesson shows above
+ * its problems). The sidebar links here for subtopics that have no lesson.
  */
-export default function MintSubtopicPage({
+export default function MintSubtopicPage(
+  props: PageProps<object, MintPageContext>
+) {
+  return (
+    <ConfettiProvider>
+      <MintSubtopicPageContent {...props} />
+    </ConfettiProvider>
+  );
+}
+
+function MintSubtopicPageContent({
   pageContext,
 }: PageProps<object, MintPageContext>) {
   const found: MintPageContext | null = pageContext?.subtopic
@@ -81,29 +102,45 @@ export default function MintSubtopicPage({
 
   const sidebarLinks = useSidebarLinks();
   const [isMobileNavOpen, setIsMobileNavOpen] = useState(false);
-  // The sidebar only needs to know it is in the Olympiad section and which
-  // subtopic is open (marked by this page's path).
-  const pageInfo = React.useMemo(
-    () =>
-      new ModuleInfo(
-        'mint-page',
-        MINT_SECTION,
-        found?.subtopic ?? 'MINT',
-        null,
-        '',
-        '',
-        [],
-        '',
-        0,
-        {},
-        '',
-        null
-      ),
-    [found?.subtopic]
-  );
-  const activeIDs = found
-    ? [mintPagePath(found.mainTopic, found.subtopic)]
-    : [];
+  // A MINT page's id is its own path: the sidebar marks it open with it,
+  // Prev/Next find it in the page order with it, and progress is saved
+  // under it.
+  const pageId = found ? mintPagePath(found.mainTopic, found.subtopic) : '';
+  const pageInfo = React.useMemo(() => {
+    const info = new ModuleInfo(
+      pageId,
+      MINT_SECTION,
+      found?.subtopic ?? 'MINT',
+      null,
+      '',
+      '',
+      [],
+      '',
+      0,
+      {},
+      '',
+      null
+    );
+    info.url = pageId;
+    return info;
+  }, [pageId, found?.subtopic]);
+
+  // Reading progress, as on the lesson pages (see MarkdownLayout).
+  const userProgressOnModules = useUserProgressOnModules();
+  const setModuleProgress = useSetProgressOnModule();
+  const moduleProgress =
+    (userProgressOnModules && userProgressOnModules[pageId]) || 'Not Started';
+  const showConfetti = useContext(ConfettiContext);
+  const handleCompletionChange = (progress: ModuleProgress) => {
+    if (moduleProgress === progress) return;
+    setModuleProgress(pageId, progress);
+    if (
+      moduleProgress !== 'Complete' &&
+      (progress === 'Practicing' || progress === 'Complete')
+    ) {
+      showConfetti?.();
+    }
+  };
 
   return (
     <Layout>
@@ -111,60 +148,66 @@ export default function MintSubtopicPage({
         value={{
           markdownLayoutInfo: pageInfo,
           sidebarLinks,
-          activeIDs,
+          activeIDs: pageId ? [pageId] : [],
           uniqueID: null,
           isMobileNavOpen,
           setIsMobileNavOpen,
-          moduleProgress: 'Not Started',
-          handleCompletionChange: () => undefined,
+          moduleProgress,
+          handleCompletionChange,
         }}
       >
         <MobileSideNav />
         <DesktopSidebar />
-        <div className="min-h-screen bg-[var(--bg-page)] lg:pl-80">
-          <div className="sticky inset-x-0 top-0 z-10 flex items-center bg-[#0e0c18] pt-1 pl-1 lg:hidden">
-            <button
-              className="inline-flex h-12 w-12 items-center justify-center"
-              aria-label="Open sidebar"
-              onClick={() => setIsMobileNavOpen(true)}
-            >
-              <svg
-                className="h-6 w-6"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
+        <div className="min-h-screen w-full bg-[var(--bg-page)] lg:pl-80">
+          <MobileAppBar />
+          {/* Same column, spacing and top/bottom bars as the lesson pages
+              (MarkdownLayout's ContentContainer). */}
+          <main className="relative overflow-x-hidden pt-6 focus:outline-hidden lg:pt-2">
+            <div className="px-5 sm:px-8 lg:px-10 xl:px-12">
+              <div className="hidden lg:block">
+                <NavBar />
+                <div className="h-8" />
+              </div>
+
+              {/* Same title, author and progress button as the lesson
+                  pages' header (ModuleHeaders). */}
+              <div className="mb-4 sm:flex sm:items-center sm:justify-between">
+                <div className="min-w-0 flex-1">
+                  <h1 className="dark:text-dark-high-emphasis text-4xl font-bold text-gray-900 sm:text-6xl">
+                    {found?.subtopic ?? 'MINT'}
+                  </h1>
+                  {found && (
+                    <p className="dark:text-dark-med-emphasis mt-1 text-gray-500">
+                      Author: {mintAuthor(found.mainTopic, found.subtopic)}
+                    </p>
+                  )}
+                </div>
+                {found && (
+                  <div className="ml-4 hidden lg:flex lg:shrink-0">
+                    <ClientOnly>
+                      <MarkCompleteButton
+                        state={moduleProgress}
+                        onChange={handleCompletionChange}
+                      />
+                    </ClientOnly>
+                  </div>
+                )}
+              </div>
+
+              {/* Same section heading the lessons put above their MINT box. */}
+              <h2
+                id="intuitions-and-problems"
+                className="dark:text-dark-high-emphasis mt-12 mb-5 text-3xl leading-tight font-bold text-gray-700"
               >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2}
-                  d="M4 6h16M4 12h16M4 18h16"
-                />
-              </svg>
-            </button>
-          </div>
-          {/* Same side padding as the lesson pages' content column. */}
-          <div className="px-5 py-8 sm:px-8 lg:px-10 xl:px-12">
-            {/* Same title and author style as the lesson pages' header. */}
-            <div className="mb-6">
-              <h1 className="dark:text-dark-high-emphasis text-4xl font-bold text-gray-900 sm:text-6xl">
-                {found?.subtopic ?? 'MINT'}
-              </h1>
-              {found && (
-                <p className="dark:text-dark-med-emphasis mt-1 text-gray-500">
-                  Author: {mintAuthor(found.mainTopic, found.subtopic)}
-                </p>
-              )}
+                Intuitions and Problems
+              </h2>
+              <MintEmbed url={url} title={title} />
+
+              <div className="pt-4 pb-6">
+                <NavBar alignNavButtonsRight={false} />
+              </div>
             </div>
-            {/* Same section heading the lessons put above their MINT box. */}
-            <h2
-              id="intuitions-and-problems"
-              className="dark:text-dark-high-emphasis mt-12 mb-5 text-3xl leading-tight font-bold text-gray-700"
-            >
-              Intuitions and Problems
-            </h2>
-            <MintEmbed url={url} title={title} />
-          </div>
+          </main>
         </div>
       </MarkdownLayoutContext.Provider>
     </Layout>

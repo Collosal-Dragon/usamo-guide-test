@@ -5,6 +5,7 @@ import { useMarkdownLayout } from '../../context/MarkdownLayoutContext';
 import { MarkdownLayoutSidebarModuleLinkInfo } from '../../models/module';
 import { SolutionInfo } from '../../models/solution';
 import Breadcrumbs from './Breadcrumbs';
+import { MINT_SECTION, olympiadPageOrder } from './SidebarNav/mintSubtopics';
 
 const NavBar = ({ alignNavButtonsRight = true }) => {
   const moduleLayoutInfo = useMarkdownLayout();
@@ -12,7 +13,12 @@ const NavBar = ({ alignNavButtonsRight = true }) => {
 
   const sortedModuleLinks = React.useMemo(() => {
     if (markdownLayoutInfo instanceof SolutionInfo) return undefined;
-    const links: MarkdownLayoutSidebarModuleLinkInfo[] = [];
+    // The Olympiad section steps through every sidebar item, MINT subtopic
+    // pages included.
+    if (markdownLayoutInfo.section === MINT_SECTION) {
+      return olympiadPageOrder(sidebarLinks);
+    }
+    const links: Pick<MarkdownLayoutSidebarModuleLinkInfo, 'id' | 'url'>[] = [];
     for (const group of MODULE_ORDERING[markdownLayoutInfo.section]) {
       for (const id of group.items) {
         const link = sidebarLinks.find(x => x.id === id);
@@ -20,7 +26,7 @@ const NavBar = ({ alignNavButtonsRight = true }) => {
       }
     }
     return links;
-  }, [sidebarLinks]);
+  }, [markdownLayoutInfo, sidebarLinks]);
   const moduleIdx = React.useMemo(
     () => sortedModuleLinks?.findIndex(x => x.id === markdownLayoutInfo.id),
     [markdownLayoutInfo, sortedModuleLinks]

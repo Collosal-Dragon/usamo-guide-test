@@ -145,3 +145,42 @@ export const MINT_AUTHOR_PLACEHOLDER = '_';
 export function mintAuthor(mainTopic: string, subtopic: string): string {
   return MINT_AUTHORS[`${mainTopic}/${subtopic}`] ?? MINT_AUTHOR_PLACEHOLDER;
 }
+
+/**
+ * Every page of the Olympiad section in sidebar order, for Prev/Next: under
+ * each MINT main topic, each subtopic's lessons (all of them, in order) or,
+ * for a subtopic without lessons, its MINT page; then lessons in chapters
+ * outside the MINT topics. A MINT page's id is its path (see mintPagePath).
+ */
+export function olympiadPageOrder(
+  lessons: { id: string; url: string }[]
+): { id: string; url: string }[] {
+  const chapters = MODULE_ORDERING[MINT_SECTION];
+  const lessonsOf = (items: string[]) =>
+    items
+      .map(id => lessons.find(l => l.id === id))
+      .filter((l): l is { id: string; url: string } => !!l);
+  const usedChapters = new Set<(typeof chapters)[number]>();
+  const order: { id: string; url: string }[] = [];
+  for (const topic of MINT_TOPICS) {
+    for (const subtopic of topic.subtopics) {
+      const chapter = chapters.find(
+        c =>
+          c.group === topic.name &&
+          c.name === subtopic &&
+          lessonsOf(c.items).length > 0
+      );
+      if (chapter) {
+        usedChapters.add(chapter);
+        order.push(...lessonsOf(chapter.items));
+      } else {
+        const path = mintPagePath(topic.name, subtopic);
+        order.push({ id: path, url: path });
+      }
+    }
+  }
+  for (const chapter of chapters) {
+    if (!usedChapters.has(chapter)) order.push(...lessonsOf(chapter.items));
+  }
+  return order;
+}

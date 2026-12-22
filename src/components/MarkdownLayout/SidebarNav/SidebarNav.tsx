@@ -266,6 +266,7 @@ export const SidebarNav = () => {
                     label={item.label}
                     url={item.url}
                     isActive={isItemActive(item)}
+                    progressModuleId={item.url}
                   />
                 )
               )}
